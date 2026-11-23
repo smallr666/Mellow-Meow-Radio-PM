@@ -5,7 +5,7 @@
    （對應方式是每個項目的 id，請不要隨意更改 id）。
    ========================================================= */
 window.MM_DATA = {
-  version: "2026.11.19-3",
+  version: "2026.11.23-1",
   updated: "2026-11-19",
 
   rules: [
@@ -303,9 +303,9 @@ Mellow Meow 第一首歌〈La La〉
         },
         {
           id: "d3",
-          title: "11/20（五）看一次數據，記在筆記",
+          title: "改到 11/27（五）和 Still On 一起看數據，記在筆記",
           tag: "數據",
-          detail: "只看三個數字就好：YT 平均觀看時長、Short 觀看數、IG 輪播收藏數。寫進「筆記」，下次跟 Claude 討論時貼給它。"
+          detail: "11/20 是 Still On 首播日，這次沒看沒關係，11/27 兩首一起看、一起比較。只看三個數字就好：YT 平均觀看時長、Short 觀看數、IG 輪播收藏數。寫進「筆記」，下次跟 Claude 討論時貼給它。"
         },
         {
           id: "d4",
@@ -332,15 +332,15 @@ Mellow Meow 第一首歌〈La La〉
           title: "準備",
           sub: "11/20（五）之前，時間很趕，照順序做",
           tasks: [
-            { id: "song2-b1", title: "從上一首的留言挑 1 句「一句話」（這首沒有留言可用，勾掉跳過）", tag: "互動", detail: "La La 目前還沒有「一句話」留言，這首先跳過。留言會留給第 3 首。" },
-            { id: "song2-b2", title: "歌曲完成，歌名定案〈Still On〉", tag: "11/18（三）前・音樂" },
+            { id: "song2-b1", title: "從上一首的留言挑 1 句「一句話」（這首沒有留言可用，勾掉跳過）", tag: "互動", detail: "La La 目前還沒有「一句話」留言，這首先跳過。留言會留給第 3 首。", done: true },
+            { id: "song2-b2", title: "歌曲完成，歌名定案〈Still On〉", tag: "11/18（三）前・音樂", done: true },
             { id: "song2-b9", title: "專輯封面（1:1）已完成", tag: "11/18（三）・1:1", detail: "封面已經傳給 Claude，歌詞影片使用中。", done: true },
-            { id: "song2-b4", title: "YT 文案已定案（標題、縮圖字、說明欄）", tag: "11/18（三）・文案", detail: "定案內容在「發布」分頁。IG 輪播的文案等敘事方向討論完再寫。" },
-            { id: "song2-b5", title: "縮圖全部完成：YT 縮圖、YT Shorts 封面（9:16）、IG Reels 封面（4:5）", tag: "11/19（四）・縮圖", detail: "Shorts 和 Reels 封面由 Claude 用歌詞影片的素材產出：Still_On_YT-Shorts封面_1080x1920.jpg、Still_On_IG-Reels封面_1080x1350.jpg。" },
-            { id: "song2-b3", title: "檢查 Claude 修正後的歌詞影片（v2，戴耳機看對時）", tag: "11/19（四）前・YT", detail: "v2 修正：0:15 Thought by thought 提早；後半段整體重新對時（2:02 Another 延後約 1.5 秒、2:05 Nothing lost 延後、2:10 The rest of the night 多停 1.5 秒、2:13 Another 延後）；每句唱完會預告下一句（跨段落也會顯示）。", steps: ["戴耳機從頭看一次", "重點：0:15、0:28、2:02、2:05、2:10、2:13", "有不對的時間點記下秒數告訴 Claude"] },
-            { id: "song2-b6", title: "檢查 Claude 做好的直式短片（Short 和 Reel 共用）", tag: "11/19（四）前・9:16", detail: "Still_On_Short.mp4（18.8 秒、1080×1920）。段落：Then I look up, it's dark outside → 第一段副歌 → But there's a light on down the street。字卡：走出公司 → 天已經黑了 → 還好，燈還亮著。" },
-            { id: "song2-b8", title: "上傳並排定首播 11/20（五）21:00", tag: "11/19（四）晚上・YT", detail: "首播前一天排好，觀眾才有時間按「通知我」。", steps: ["YouTube 工作室 → 建立 → 上傳影片", "貼上標題、說明欄、標籤；上傳縮圖", "變造或合成內容：選「是」", "排定時間 → 設為首播 → 11/20（五）21:00"] },
-            { id: "song2-b7", title: "IG 歌詞互動輪播（下班存檔點・GTA6）已在 Figma 完成，檢查後匯出 7 張 PNG", tag: "11/22（日）前・IG 4:5", detail: "使用新版 Figma「Still On_IG下班存檔點輪播（7 張・GTA6）」：https://www.figma.com/design/6ay6Esf1FewmSOFAs9QgiE/MellowMeow.radio?node-id=6093-569 。03–05 是便利商店、玄關、電視三盞燈的照片。舊的方向 C（便利商店固定款）保留在 6086-190 當備用，不用匯出。" },
+            { id: "song2-b4", title: "YT 文案已定案（標題、縮圖字、說明欄）", tag: "11/18（三）・文案", detail: "定案內容在「發布」分頁。IG 輪播的文案等敘事方向討論完再寫。", done: true },
+            { id: "song2-b5", title: "縮圖全部完成：YT 縮圖、YT Shorts 封面（9:16）、IG Reels 封面（4:5）", tag: "11/19（四）・縮圖", detail: "Shorts 和 Reels 封面由 Claude 用歌詞影片的素材產出：Still_On_YT-Shorts封面_1080x1920.jpg、Still_On_IG-Reels封面_1080x1350.jpg。", done: true },
+            { id: "song2-b3", title: "檢查 Claude 修正後的歌詞影片（v2，戴耳機看對時）", tag: "11/19（四）前・YT", detail: "v2 修正：0:15 Thought by thought 提早；後半段整體重新對時（2:02 Another 延後約 1.5 秒、2:05 Nothing lost 延後、2:10 The rest of the night 多停 1.5 秒、2:13 Another 延後）；每句唱完會預告下一句（跨段落也會顯示）。", steps: ["戴耳機從頭看一次", "重點：0:15、0:28、2:02、2:05、2:10、2:13", "有不對的時間點記下秒數告訴 Claude"], done: true },
+            { id: "song2-b6", title: "檢查 Claude 做好的直式短片（Short 和 Reel 共用）", tag: "11/19（四）前・9:16", detail: "Still_On_Short.mp4（18.8 秒、1080×1920）。段落：Then I look up, it's dark outside → 第一段副歌 → But there's a light on down the street。字卡：走出公司 → 天已經黑了 → 還好，燈還亮著。", done: true },
+            { id: "song2-b8", title: "上傳並排定首播 11/20（五）21:00", tag: "11/19（四）晚上・YT", detail: "首播前一天排好，觀眾才有時間按「通知我」。", steps: ["YouTube 工作室 → 建立 → 上傳影片", "貼上標題、說明欄、標籤；上傳縮圖", "變造或合成內容：選「是」", "排定時間 → 設為首播 → 11/20（五）21:00"], done: true },
+            { id: "song2-b7", title: "IG 歌詞互動輪播（下班存檔點・GTA6）7 張 PNG 已匯出", tag: "11/22（日）前・IG 4:5", detail: "使用新版 Figma「Still On_IG下班存檔點輪播（7 張・GTA6）」：https://www.figma.com/design/6ay6Esf1FewmSOFAs9QgiE/MellowMeow.radio?node-id=6093-569 。03–05 是便利商店、玄關、電視三盞燈的照片。舊的方向 C（便利商店固定款）保留在 6086-190 當備用，不用匯出。", done: true },
           ]
         },
         {
@@ -348,9 +348,9 @@ Mellow Meow 第一首歌〈La La〉
           title: "上線當天",
           sub: "11/20（五）晚上",
           tasks: [
-            { id: "song2-c1", title: "11/20（五）21:00 首播開始後，發置頂留言", tag: "YT" },
-            { id: "song2-c2", title: "11/20（五）21:00 IG 發 Reel（打開分享到 Threads）", tag: "IG" },
-            { id: "song2-c3", title: "首播結束後，設為頻道的精選影片", tag: "YT" }
+            { id: "song2-c1", done: true, title: "11/20（五）21:00 首播開始後，發置頂留言", tag: "YT" },
+            { id: "song2-c2", done: true, title: "11/20（五）21:00 IG 發 Reel（打開分享到 Threads）", tag: "IG" },
+            { id: "song2-c3", done: true, title: "首播結束後，設為頻道的精選影片", tag: "YT" }
           ]
         },
         {
@@ -358,8 +358,8 @@ Mellow Meow 第一首歌〈La La〉
           title: "上線後",
           sub: "11/23（一）起",
           tasks: [
-            { id: "song2-d1", title: "11/23（一）21:00 發 YT Short", tag: "YT" },
-            { id: "song2-d2", title: "11/23（一）21:00 發 IG 歌詞互動輪播", tag: "IG" },
+            { id: "song2-d1", title: "11/23（一）21:00 發 YT Short", tag: "YT", detail: "用 Still_On_Short.mp4，封面用 Still_On_YT-Shorts封面_1080x1920.jpg；記得連結到〈Still On〉完整版（「相關影片」選它）。" },
+            { id: "song2-d2", title: "11/23（一）21:00 發 IG 歌詞互動輪播", tag: "IG", detail: "照順序放 01–07 張 PNG，貼上「發布」分頁的定稿文案，記得打開分享到 Threads。發文後 30 分鐘內回前幾則留言。" },
             { id: "song2-d3", title: "11/27（五）看一次數據，記在筆記", tag: "數據", detail: "只看三個數字：YT 平均觀看時長、Short 觀看數、IG 輪播收藏數。和 La La 比較看看。" },
             { id: "song2-d4", title: "收集「一句話」留言，12/1（二）前挑 3–5 則記進筆記（給第 3 首用）", tag: "互動" }
           ]
@@ -466,19 +466,14 @@ Mellow Meow 第二首歌〈Still On〉
         {
           label: "歌詞互動輪播文案（11/23（一）21:00，定稿）",
           platform: "IG",
-          text: `GTA6 終於上市了，
-但我今天的主線任務，還是：下班。
+          text: `GTA6 上市了，
+但我的主線任務，還是：下班。
 
 上班亮著的是任務，
 下班亮著的是存檔點。
 
-〈Still On〉裡有一句：
-There's a light on down the street.
-天空比我先下班，但街角還有一盞燈。
-
 下班後，你最期待哪盞燈亮著？
 留言告訴我，一盞就好 👇
-我先：電視的燈（今晚只玩一小時，真的）
 
 💬 你的一句話，可能會被寫進下一首歌
 🎧 完整版〈Still On〉在主頁的 YouTube 連結

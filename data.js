@@ -5,15 +5,16 @@
    （對應方式是每個項目的 id，請不要隨意更改 id）。
    ========================================================= */
 window.MM_DATA = {
-  version: "2026.11.23-1",
-  updated: "2026-11-19",
+  version: "2026.11.25-1",
+  updated: "2026-11-25",
 
   rules: [
-    "主力只經營 YouTube 和 Instagram，Threads 只用 IG 發文時的「分享到 Threads」順手帶過。",
-    "一首歌，同一個平台最多 2 則：YT＝歌詞影片＋1 支 Short；IG＝1 支 Reel＋1 則歌詞互動輪播（7 張）。",
-    "語氣像在超市後門一起放空的同事：不勵志、不雞湯、有點累但會笑。",
-    "固定互動：「用一句話形容你今天」，每首歌挑幾則寫進下一首，並在說明欄標註。說到要做到。",
-    "不講創作過程，不用藝術家口吻。我們都是普通上班族。"
+    "11/25 起轉型：主力格式改成每隔週五 21:00 一集「下班歌單」（約 1 小時），單曲收進歌單裡，不再單獨發歌詞影片。",
+    "歌單基調：輕鬆、帶一點興奮和雀躍，像下班路上腳步突然變輕（參考 imase〈NIGHT DANCER〉的律動感）。",
+    "每集：YT 1 支歌單長片＋每週 2 支 Short；IG 每週 2 支 Reel（和 Short 同一支）。IG 歌詞輪播先暫停，IG 粉絲到 300 人再恢復。",
+    "人味：說明欄、置頂留言、曲目表都用「慢喵電台 DJ」的口吻寫，每集放一句你自己當天下班的真實小事。",
+    "互動先從低門檻開始（IG 限動投票）；「一句話」留言照收，挑到的會寫進歌單裡的新歌，並在說明欄標註。",
+    "語氣像在超市後門一起放空的同事：不勵志、不雞湯、有點累但會笑。不講創作過程。"
   ],
 
   phases: [
@@ -67,29 +68,25 @@ window.MM_DATA = {
       ]
     },
     {
+      id: "P",
+      title: "轉型成「下班歌單」",
+      sub: "11/30（一）前，大約 20 分鐘",
+      tasks: [
+        { id: "p1", title: "確認 Suno 方案的下載額度（Pro 每月 20 首、Premier 60 首）", tag: "11/27（五）前・Suno", detail: "一集歌單約 18 首，Pro 方案一個月的額度幾乎用完。建議這個月升級 Premier，或先在 Suno 線上試聽挑好，只下載確定要用的。" },
+        { id: "p2", title: "在 YT 建立公開播放清單「Mellow Meow 下班歌單」", tag: "YT", detail: "之後每集歌單、La La、Still On 都加進去，讓觀眾一次播完。" },
+        { id: "p3", title: "YT 頻道說明加一句「每隔週五 21:00，一小時下班歌單」", tag: "YT", detail: "到「品牌」分頁可以複製新版頻道說明。" }
+      ]
+    },
+    {
       id: "E",
       ongoing: true,
       title: "長期節奏",
-      sub: "有空再慢慢來",
+      sub: "照這個節奏走",
       tasks: [
-        {
-          id: "e1",
-          title: "每隔週五一首新歌，照「發布公式」走",
-          tag: "固定",
-          detail: "每首歌：YT 歌詞影片＋1 支 Short；IG 1 支 Reel＋1 則輪播。不多發。"
-        },
-        {
-          id: "e2",
-          title: "累積 4 首歌後，做一支 20–30 分鐘的「下班歌單」",
-          tag: "長片",
-          detail: "只用自己的歌，畫面用窗邊黑貓。長片能拉觀看時長，但不要做成無限循環的量產片。"
-        },
-        {
-          id: "e3",
-          title: "La La 上架 Spotify / Apple Music",
-          tag: "串流",
-          detail: "透過發行商上架。上架前先確認該發行商對 AI 輔助音樂的規定。"
-        }
+        { id: "e1", title: "每隔週五 21:00 一集「下班歌單」（約 1 小時），照「發布公式」走", tag: "固定", detail: "每集約 18 首，可以包含 1–2 首有歌詞的新歌當主打。" },
+        { id: "e2", title: "每週 2 支 Short／Reel（同一支短片，YT 和 IG 都發）", tag: "固定", detail: "Shorts 是目前唯一有自然流量的地方。每支 15 秒，一句上班族台詞＋一段律動，結尾導到完整歌單。" },
+        { id: "e3", title: "La La 上架 Spotify / Apple Music", tag: "串流", detail: "建議用 DistroKid，上傳時勾選 AI Credits，不要開 YouTube Content ID。之後可以把整集歌單做成專輯上架。" },
+        { id: "e4", title: "12/31（四）看 4 週實驗結果：歌單平均觀看時長、Shorts 觀看數、新增訂閱", tag: "數據", detail: "有起色就繼續；沒起色，回頭調標題和情境。" }
       ]
     }
   ],
@@ -483,10 +480,166 @@ Mellow Meow 第二首歌〈Still On〉
       ]
     },
     {
-      id: "song3",
-      title: "第 3 首（未命名）",
-      subtitle: "會用上 La La、Still On 的「一句話」留言",
-      date: "2026-12-04T21:00:00+08:00"
+      id: "pl1",
+      kind: "playlist",
+      title: "下班歌單 Vol.1｜CLOCK OUT GROOVE",
+      subtitle: "下班路上，腳步突然變輕了",
+      date: "2026-12-04T21:00:00+08:00",
+      schedule: [
+        { day: "首播", date: "12/4（五）21:00", items: [ { platform: "YT", what: "歌單長片首播＋DJ 置頂留言", task: "pl1-c1" }, { platform: "IG", what: "Reel #1（順手分享到 Threads）", task: "pl1-c2" } ] },
+        { day: "第 2 支短片", date: "12/7（一）21:00", items: [ { platform: "YT", what: "Short #2", task: "pl1-d1" }, { platform: "IG", what: "Reel #2", task: "pl1-d1" } ] },
+        { day: "第 3 支短片", date: "12/10（四）21:00", items: [ { platform: "YT", what: "Short #3", task: "pl1-d2" }, { platform: "IG", what: "Reel #3", task: "pl1-d2" } ] }
+      ],
+      phases: [
+        {
+          id: "pl1-B",
+          title: "準備",
+          sub: "12/4（五）之前，照順序做",
+          tasks: [
+            { id: "pl1-b1", title: "Suno 生成並挑出 18 首（含 1–2 首有歌詞的主打）", tag: "11/29（日）前・音樂", detail: "風格 Prompt 和 18 首的曲目清單在「發布」分頁。每首先在 Suno 線上試聽，確定要用再下載（WAV），省下載額度。La La 放最後一首當收尾，Still On 放中段。", steps: ["到「發布」分頁複製共用風格 Prompt", "照曲目清單一首一首生成，每首挑一個版本", "確定 18 首後再下載 WAV", "檔名照順序改成 01_曲名.wav"] },
+            { id: "pl1-b2", title: "歌單主視覺（16:9）：GPT 生成，黑貓在夜晚的街上", tag: "11/29（日）前・視覺", detail: "長片畫面和 YT 縮圖都用這張。GPT Prompt 在「發布」分頁。" },
+            { id: "pl1-b3", title: "把 18 首音檔和主視覺傳給 Claude", tag: "11/30（一）前・交件", detail: "在 Meow and Motion 專案的對話直接傳檔案。" },
+            { id: "pl1-b4", title: "Claude 製作：1 小時歌單影片、縮圖、說明欄（含曲目時間軸）、3 支 Short", tag: "12/2（三）前・Claude", detail: "Claude 會把 18 首接起來（交叉淡入淡出、音量一致），畫面沿用唱片＋黑膠的版型，加上目前播放的曲名。" },
+            { id: "pl1-b5", title: "檢查成品，填上置頂留言裡的「今天的下班小事」", tag: "12/3（四）前・檢查", detail: "置頂留言要放一句你自己當天真實的下班小事，這是頻道的人味來源。" },
+            { id: "pl1-b6", title: "上傳並排定首播 12/4（五）21:00", tag: "12/3（四）晚上・YT", steps: ["YouTube 工作室 → 建立 → 上傳影片", "貼上標題、說明欄（含曲目時間軸）、標籤；上傳縮圖", "變造或合成內容：選「是」", "加入播放清單「Mellow Meow 下班歌單」", "排定時間 → 設為首播 → 12/4（五）21:00"] }
+          ]
+        },
+        {
+          id: "pl1-C",
+          title: "首播當天",
+          sub: "12/4（五）晚上",
+          tasks: [
+            { id: "pl1-c1", title: "12/4（五）21:00 首播開始後，發 DJ 置頂留言", tag: "YT" },
+            { id: "pl1-c2", title: "12/4（五）21:00 IG 發 Reel #1（打開分享到 Threads）", tag: "IG" },
+            { id: "pl1-c3", title: "設為頻道的精選影片和預告片", tag: "YT", detail: "長片比單曲更適合當首頁門面。" }
+          ]
+        },
+        {
+          id: "pl1-D",
+          title: "首播後",
+          sub: "12/5（六）起",
+          tasks: [
+            { id: "pl1-d0", title: "12/5（六）IG 限時動態發投票：「下班後你是哪一種？」", tag: "IG 限動", detail: "A 一到家就癱在沙發／B 還在回訊息。附上歌單連結貼紙。" },
+            { id: "pl1-d1", title: "12/7（一）21:00 發 Short #2＋Reel #2（同一支）", tag: "YT・IG" },
+            { id: "pl1-d2", title: "12/10（四）21:00 發 Short #3＋Reel #3（同一支）", tag: "YT・IG" },
+            { id: "pl1-d3", title: "12/11（五）看一次數據，記在筆記", tag: "數據", detail: "只看三個數字：歌單平均觀看時長、Shorts 觀看數、新增訂閱。和 La La、Still On 比較。" }
+          ]
+        }
+      ],
+      copy: [
+        {
+          label: "這集的情境（Vol.1）",
+          platform: "共用",
+          text: `下班路上，腳步突然變輕了。
+不是因為事情做完了，是因為今天終於結束了。
+
+基調：輕鬆、帶一點興奮和雀躍，夜晚的城市、街燈、便利商店的光。
+參考：imase〈NIGHT DANCER〉的律動感（只參考氛圍，不模仿歌手）。
+長度：約 18 首、55–60 分鐘。前段慢慢熱起來，中段最輕快，最後 3 首放慢收尾。`
+        },
+        {
+          label: "Suno 共用風格 Prompt（Styles，每首都貼）",
+          platform: "Suno",
+          text: `neo city pop, chill funk groove, 100-106 BPM, bouncy bassline, clean funky guitar cutting, warm Rhodes, soft synth pads, crisp drums with light handclaps, night city lights, playful and upbeat but relaxed, feel-good, smooth airy vocals
+
+Exclude Styles：
+heavy rock, distorted guitar, EDM drop, trap hi-hats, sad ballad, orchestral, screaming
+
+小提醒：
+・純音樂的曲子打開 Instrumental
+・有歌詞的主打用 Custom 模式，貼上歌詞
+・Suno 不能寫歌手名字，只寫風格`
+        },
+        {
+          label: "曲目清單（18 首，照順序生成）",
+          platform: "Suno",
+          text: `01 Clock Out｜純音樂｜102 BPM，開場：吉他刷弦慢慢進來
+02 Elevator Down｜純音樂｜104 BPM，電梯往下的輕快感，加一點口哨 synth
+03 Green Light｜純音樂｜106 BPM，過馬路的綠燈，鼓組更跳
+04 Still On｜原曲｜（已完成）
+05 Convenience Glow｜純音樂｜100 BPM，便利商店的光，Rhodes 主旋律
+06 Read Later｜有歌詞・新主打｜104 BPM，主題：訊息先已讀，明天再回
+07 Neon Steps｜純音樂｜108 BPM，霓虹燈下的腳步，貝斯更突出
+08 Bus No.21｜純音樂｜102 BPM，公車窗外的夜景，柔和 pad
+09 Lucky Snack｜純音樂｜106 BPM，買到最後一個布丁的小確幸，拍手聲
+10 Off Duty｜有歌詞・新主打｜105 BPM，主題：手機調成勿擾的那一秒
+11 Rooftop Breeze｜純音樂｜100 BPM，頂樓吹風，薩克斯風點綴
+12 Midnight Errands｜純音樂｜104 BPM，深夜去買衛生紙也很開心
+13 Weekend Loading｜純音樂｜108 BPM，週五晚上，整張最雀躍的一首
+14 Half Price Sushi｜純音樂｜102 BPM，超市半價壽司，俏皮的鍵盤
+15 Window Seat｜純音樂｜98 BPM，開始放慢
+16 Shower Thoughts｜純音樂｜95 BPM，洗完澡，Lo-fi 一點
+17 Couch Mode｜純音樂｜92 BPM，攤在沙發，柔和的吉他
+18 La La｜原曲｜（已完成，收尾）`
+        },
+        {
+          label: "歌單主視覺 GPT Prompt（16:9）",
+          platform: "GPT",
+          text: `請生成一張 16:9 的插畫，和附上的 Mellow Meow 頭像同一隻黑貓、同樣的畫風（扁平、柔和、帶顆粒感）。
+
+畫面：夜晚的城市街道，黑貓戴著白色耳機，背著小包，腳步輕快地走在人行道上，像在跟著音樂搖擺。旁邊是亮著暖光的便利商店和街燈，遠處有霓虹招牌（沒有可讀的文字）。
+色調：深藍夜空、暖黃燈光、一點點粉紫霓虹。氣氛輕鬆、雀躍。
+構圖：黑貓在畫面右側三分之一，左側留出乾淨的空間放標題文字。
+不要任何文字、商標、浮水印。`
+        },
+        {
+          label: "標題（三選一，推薦 A）",
+          platform: "YT",
+          text: `A｜下班路上，腳步突然變輕了 🌃｜輕快 City Pop 歌單｜Mellow Meow 下班歌單 Vol.1
+B｜打卡之後的 1 小時 🎧｜帶點雀躍的下班 BGM｜Chill City Pop Playlist
+C｜今天終於結束了 ✨｜下班路上聽的輕快歌單｜1 Hour Playlist
+
+縮圖字（配 A）：腳步變輕的 1 小時`
+        },
+        {
+          label: "影片說明欄（曲目時間軸由 Claude 剪完後填入）",
+          platform: "YT",
+          text: `走出公司的那一秒，腳步突然變輕了。
+但，不是事情做完了，是今天終於結束了。
+
+📻 Tracklist
+00:00 Clock Out
+（其餘時間軸剪輯完成後填入）
+
+💬 留言用一句話形容下班後的心情，可能會被寫進下一首歌
+🎧 下班歌單每隔週五 21:00 上線｜https://www.youtube.com/@MellowMeow-Radio
+📷 IG｜https://www.instagram.com/mellowmeow.radio/
+
+#citypop #下班音樂 #mellowmeow
+
+
+Music by Mellow Meow Radio. Created with Suno AI and visualized through Claude. All tracks are original compositions.
+
+Copyright Notice
+ⓒ 2026 Mellow Meow Radio. All rights reserved.`
+        },
+        {
+          label: "DJ 置頂留言（［］裡填你當天真實的小事）",
+          platform: "YT",
+          text: `📻 慢喵電台，Vol.1 開播。
+今天的下班時間是 ［例如：19:42］，［例如：比昨天晚了 12 分鐘，但便利商店還有布丁］。
+
+這一個小時，誰的訊息都先不用回。
+你今天幾點下班？留言報到一下 👇`
+        },
+        {
+          label: "Short／Reel 字卡（3 支，每支 15 秒）",
+          platform: "共用",
+          text: `#1（12/4）打卡的那一秒 → BGM 自動切換成這首 🎧
+#2（12/7）已讀不回，是我下班後最後的尊嚴 → 那就讓歌先回你
+#3（12/10）週四晚上 → 離週末只剩一個睡眠的距離 ✨
+
+每支結尾：完整 1 小時歌單在主頁 ↑
+Short 標題格式：字卡那句＋ #下班音樂 #citypop #mellowmeow`
+        }
+      ]
+    },
+    {
+      id: "pl2",
+      kind: "playlist",
+      title: "下班歌單 Vol.2（情境待定）",
+      subtitle: "會用上留言裡的「一句話」",
+      date: "2026-12-18T21:00:00+08:00"
     }
   ],
 
@@ -497,65 +650,53 @@ Mellow Meow 第二首歌〈Still On〉
         title: "準備",
         sub: "{friShort} 之前",
         tasks: [
-          { id: "b1", title: "從上一首的留言挑 1 句「一句話」，寫進這首歌", tag: "{fri-10} 前・互動", detail: "這是對觀眾的承諾：說要寫進歌裡，就要真的寫。記下是誰的留言，說明欄要標註。沒有留言就勾掉跳過。" },
-          { id: "b2", title: "歌曲完成，決定歌名", tag: "{fri-7} 前・音樂" },
-          { id: "b9", title: "專輯封面（1:1）：所有素材的基礎，最先做", tag: "{fri-6} 前・1:1", detail: "歌詞影片、YT 縮圖、IG／Reels 封面都會用到封面，所以要第一個完成。" },
-          { id: "b4", title: "跟 Claude 一起產出全部文案（標題、縮圖字、說明欄、留言、Short、Reel、輪播）", tag: "{fri-6} 前・文案", detail: "到「發布」分頁按「複製請求給 Claude」，貼上歌詞一起產出。說明欄照「品牌」分頁的固定格式。縮圖要用到縮圖字，所以文案要在縮圖之前。" },
-          { id: "b5", title: "用封面做 YT 縮圖、IG 封面、Reels 封面（加上縮圖字）", tag: "{fri-5} 前・縮圖" },
-          { id: "b3", title: "做歌詞影片（16:9，畫面放專輯封面）", tag: "{fri-4} 前・YT" },
-          { id: "b6", title: "直式短片（從歌詞影片剪，Short 和 Reel 共用）", tag: "{fri-3} 前・9:16", detail: "副歌 15–20 秒，0 秒就放字卡。可以請 Claude 直接做。" },
-          { id: "b8", title: "上傳並排定首播 {fri}", tag: "{fri-1} 前・YT", steps: ["YouTube 工作室 → 建立 → 上傳影片", "貼上標題、說明欄、標籤；上傳縮圖", "變造或合成內容：選「是」", "排定時間 → 設為首播 → {fri}"] },
-          { id: "b7", title: "IG 歌詞互動輪播：先和 Claude 討論敘事方向，再到 Figma 製作（{mon} 才發）", tag: "{fri+2} 前・IG 4:5", detail: "01 封面頁、07 頻道介紹頁固定格式；中間的敘事每首可以不同；設計風格沿用同一套版面。" }
+          { id: "b1", title: "和 Claude 決定這集的情境和歌單名稱", tag: "{fri-10} 前・企劃", detail: "到「發布」分頁按「複製請求給 Claude」。情境要具體，例如「週五晚上的捷運」「洗完澡不想滑手機」。有挑到的「一句話」留言也一起貼。" },
+          { id: "b2", title: "Suno 生成並挑出約 18 首（含 1–2 首有歌詞的主打）", tag: "{fri-5} 前・音樂", detail: "照 Claude 給的風格 Prompt 和曲目清單生成。先線上試聽，確定再下載 WAV，省額度。" },
+          { id: "b3", title: "歌單主視覺（16:9）", tag: "{fri-5} 前・視覺", detail: "長片畫面和縮圖都用這張。" },
+          { id: "b4", title: "把音檔和主視覺傳給 Claude", tag: "{fri-4} 前・交件" },
+          { id: "b5", title: "Claude 製作：1 小時歌單影片、縮圖、說明欄（含時間軸）、3 支 Short", tag: "{fri-2} 前・Claude" },
+          { id: "b6", title: "檢查成品、填上置頂留言的真實小事，上傳並排定首播 {fri}", tag: "{fri-1} 前・YT", steps: ["YouTube 工作室 → 建立 → 上傳影片", "貼上標題、說明欄（含時間軸）、標籤；上傳縮圖", "變造或合成內容：選「是」", "加入播放清單「Mellow Meow 下班歌單」", "排定時間 → 設為首播 → {fri}"] }
         ]
       },
       {
         id: "C",
-        title: "上線當天",
+        title: "首播當天",
         sub: "{friShort} 晚上",
         tasks: [
-          { id: "c1", title: "{fri} 首播開始後，發置頂留言", tag: "YT" },
-          { id: "c2", title: "{fri} IG 發 Reel（打開分享到 Threads）", tag: "IG" },
+          { id: "c1", title: "{fri} 首播開始後，發 DJ 置頂留言", tag: "YT" },
+          { id: "c2", title: "{fri} IG 發 Reel #1（打開分享到 Threads）", tag: "IG" },
           { id: "c3", title: "設為頻道的精選影片", tag: "YT" }
         ]
       },
       {
         id: "D",
-        title: "上線後",
+        title: "首播後",
         sub: "{mon} 起",
         tasks: [
-          { id: "d1", title: "{mon} 發 YT Short", tag: "YT" },
-          { id: "d2", title: "{mon} 發 IG 歌詞互動輪播", tag: "IG" },
-          { id: "d3", title: "{check} 看一次數據，記在筆記", tag: "數據", detail: "只看三個數字：YT 平均觀看時長、Short 觀看數、IG 輪播收藏數。" },
-          { id: "d4", title: "收集「一句話」留言，{fri+11} 前挑 3–5 則記進筆記", tag: "互動" }
+          { id: "d0", title: "{fri+1} IG 限時動態發一個投票，附歌單連結", tag: "IG 限動" },
+          { id: "d1", title: "{mon} 發 Short #2＋Reel #2（同一支）", tag: "YT・IG" },
+          { id: "d2", title: "{fri+6} 發 Short #3＋Reel #3（同一支）", tag: "YT・IG" },
+          { id: "d3", title: "{check} 看一次數據，記在筆記", tag: "數據", detail: "只看三個數字：歌單平均觀看時長、Shorts 觀看數、新增訂閱。" }
         ]
       }
     ],
     schedule: [
-      { day: "第 1 波", date: "{fri}", items: [ { platform: "YT", what: "歌詞影片首播＋置頂留言", task: "c1" }, { platform: "IG", what: "Reel（順手分享到 Threads）", task: "c2" } ] },
-      { day: "第 2 波", date: "{mon}", items: [ { platform: "YT", what: "Short（同一支短片）", task: "d1" }, { platform: "IG", what: "歌詞互動輪播（7 張）", task: "d2" } ] }
+      { day: "首播", date: "{fri}", items: [ { platform: "YT", what: "歌單長片首播＋DJ 置頂留言", task: "c1" }, { platform: "IG", what: "Reel #1（順手分享到 Threads）", task: "c2" } ] },
+      { day: "第 2 支短片", date: "{mon}", items: [ { platform: "YT", what: "Short #2", task: "d1" }, { platform: "IG", what: "Reel #2", task: "d1" } ] },
+      { day: "第 3 支短片", date: "{fri+6}", items: [ { platform: "YT", what: "Short #3", task: "d2" }, { platform: "IG", what: "Reel #3", task: "d2" } ] }
     ]
   },
 
-  carouselFormula: [
-    "固定：01 封面頁（一句 hook，大字、一眼看懂）和 07 頻道介紹頁（慢喵電台、更新時間、提醒收藏）每首都用同一個格式",
-    "可變：02–06 的敘事方式每首歌可以不同（填空、清單、場景、選擇題…），製作前先和 Claude 討論方向",
-    "互動頁：最後一張內容頁要明確告訴觀眾留言什麼，黑貓先示範一個答案",
-    "設計一致：深色壓暗背景、奶油色紙卡、白色標題、頁碼 01 / 07、@mellowmeow.radio；情境照片一律壓暗",
-    "共用背景元件「MM/IG Sky BG」，在 Figma 改一次全部更新",
-    "文案：照輪播順序用口語寫一次，結尾放互動指令"
-  ],
-
-
   formula: [
-    "選一句上班族的真實小事當主題（加班、天黑才下班、第幾杯咖啡、等主管先走…）",
-    "歌曲完成、歌名定案 → 先做專輯封面（之後所有素材都用它）",
-    "跟 Claude 產出全部文案 → 用封面做縮圖（YT／IG／Reels）",
-    "歌詞影片（含封面）→ 從歌詞影片剪 15–20 秒直式短片，0 秒就放字卡",
-    "首播前一天上傳並排定首播",
-    "第 1 波｜首播日 21:00：YT 歌詞影片＋IG Reel",
-    "第 2 波｜首播後第 3 天 21:00：YT Short＋IG 輪播（輪播可以在這之前再做）",
-    "從留言挑 3–5 則「一句話」，寫進下一首歌，並在說明欄標註",
-    "首播一週後看一次數據，記在筆記"
+    "選一個具體的下班情境當這集主題（週五的捷運、洗完澡、深夜便利商店…），和 Claude 定歌單名稱",
+    "Suno 用共用風格 Prompt 生成約 18 首，基調輕鬆帶點雀躍；1–2 首有歌詞的新歌當主打",
+    "先試聽再下載 WAV（省額度），同時用 GPT 做 16:9 歌單主視覺",
+    "音檔＋主視覺交給 Claude：接成 1 小時長片、縮圖、說明欄（含曲目時間軸）、3 支 15 秒短片",
+    "置頂留言用慢喵電台 DJ 口吻，填一句你當天真實的下班小事",
+    "首播前一天上傳、加入播放清單「Mellow Meow 下班歌單」、排定首播",
+    "首播日 21:00：YT 歌單長片＋IG Reel #1",
+    "首播後週一、週四 21:00：Short＋Reel（同一支）",
+    "首播一週後看數據；「一句話」留言挑幾則，寫進下一集的主打歌並在說明欄標註"
   ],
 
 
@@ -658,11 +799,15 @@ New songs every other Friday, 9 PM (Taiwan time). 🐈‍⬛`
 🎧 新歌在這裡 ↓`
       },
       {
-        label: "YT 影片說明欄｜固定格式（每首歌照這個寫）",
-        text: `［兩行開頭：這首歌的情境，第二行以「但，…」轉折］
+        label: "YT 影片說明欄｜固定格式（每集歌單照這個寫）",
+        text: `［兩行開頭：這集的情境，第二行以「但，…」轉折］
+
+📻 Tracklist
+00:00 ［曲名］
+（每首一行，Claude 剪完後填入）
 
 💬 留言用一句話形容下班後的心情，可能會被寫進下一首歌
-🎧 新歌每隔週五上線｜https://www.youtube.com/@MellowMeow-Radio
+🎧 下班歌單每隔週五 21:00 上線｜https://www.youtube.com/@MellowMeow-Radio
 📷 IG｜https://www.instagram.com/mellowmeow.radio/
 
 #［曲風］ #下班音樂 #mellowmeow
@@ -672,6 +817,17 @@ Music by Mellow Meow Radio. Created with Suno AI and visualized through Claude. 
 
 Copyright Notice
 ⓒ 2026 Mellow Meow Radio. All rights reserved.`
+      },
+      {
+        label: "歌單標題公式",
+        text: `［具體的下班情境］ ＋ emoji｜［感受］＋［曲風］歌單｜Mellow Meow 下班歌單 Vol.N
+
+例：下班路上，腳步突然變輕了 🌃｜輕快 City Pop 歌單｜Mellow Meow 下班歌單 Vol.1
+觀眾搜尋的是情境和用途（下班、放鬆、BGM、1 小時），不是歌名。`
+      },
+      {
+        label: "YT 頻道說明加一句（轉型歌單版）",
+        text: `每隔週五 21:00，一小時的下班歌單。`
       },
       {
         label: "YT 頻道關鍵字",

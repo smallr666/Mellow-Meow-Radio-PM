@@ -782,7 +782,7 @@ function viewHome(){
     </section>` : ""}
 
     <section class="card span-4 tilt">
-      <span class="label"><i></i>歌曲進度</span>
+      <span class="label"><i></i>歌單進度</span>
       <div class="songrows">${songs.map(s=>{ const ts=songPhases(s).flatMap(p=>p.tasks); const n=ts.length, d=ts.filter(t=>st(t).done).length;
         return `<a class="songrow" href="#release" data-rel="${s.id}"><span class="shead"><span class="spill ${s.status}">${STATUS[s.status]}</span><span class="sname">${esc(s.title)}</span></span><span class="sc" title="${esc(fmtD(s.t,false))}">${d}/${n}</span><span class="t"><i style="width:${n?d/n*100:0}%"></i></span></a>`; }).join("")}</div>
     </section>
@@ -804,7 +804,7 @@ function viewHome(){
 let filter = "todo"; let selected = null; let scope = null; let relScope = null;
 function scopes(){ const ss=songList(); return [...ss.filter(s=>s.status==="active"), ...ss.filter(s=>s.status==="planned"), {id:"channel", title:"頻道設定", status:"channel"}, ...ss.filter(s=>s.status==="released").reverse()]; }
 function scopeTabs(cur, attr){
-  return `<div class="songtabs" role="tablist" aria-label="切換歌曲">${scopes().map(s=>{
+  return `<div class="songtabs" role="tablist" aria-label="切換集數">${scopes().map(s=>{
     const ts = s.id==="channel" ? channelPhases().filter(p=>!p.ongoing).flatMap(p=>p.tasks) : songPhases(s).flatMap(p=>p.tasks);
     const n=ts.length, d=ts.filter(t=>st(t).done).length;
     return `<button class="songtab ${s.status}" role="tab" aria-selected="${cur===s.id}" ${attr}="${s.id}"><span class="spill ${s.status}">${STATUS[s.status]}</span><b>${esc(s.title)}</b><small>${s.id==="channel"?`${d}/${n}`:`${esc(fmtD(s.t,false))}・${d}/${n}`}</small></button>`; }).join("")}</div>`;
@@ -822,7 +822,7 @@ function viewTasks(){
         <span class="tt">${esc(t.title)}</span>${s.note?`<span class="tag note">筆記</span>`:""}${t.tag?`<span class="tag">${esc(t.tag)}</span>`:""}</div>`; }).join("") : `<p class="muted" style="padding:10px 14px;margin:0">這一段都做完了 ✓</p>`}
       ${p.id!=="done" ? `<form class="addrow" data-add="${p.id}"><input placeholder="加一件事…" aria-label="在${esc(p.title)}新增"><button class="btn small ghost">加入</button></form>` : ""}</div></div>`;
   }).join("") || `<p class="empty">這裡空空的，換個篩選看看。</p>`;
-  return `<p class="page-sub">先選一首歌（或頻道設定），再看它的待辦。點一項看步驟，點方框直接打勾。</p>
+  return `<p class="page-sub">先選一集（或頻道設定），再看它的待辦。點一項看步驟，點方框直接打勾。</p>
   ${scopeTabs(scope,"data-scope")}
   <div class="chips" role="group" aria-label="篩選">
     ${[["todo","還沒做"],["all","全部"],["done","做完了"]].map(([k,v])=>`<button class="chip" data-filter="${k}" aria-pressed="${filter===k}">${v}</button>`).join("")}
@@ -860,24 +860,24 @@ function deckHTML(r){
   const items = songSchedule(r).flatMap((s,si)=>s.items.map(it=>({...it, when:s.date, wave:si})));
   const n = items.length, mid = (n-1)/2;
   const frameOf = it => /Short|Reel/.test(it.what) ? "f916" : /輪播|圖卡/.test(it.what) ? "f45" : "f169";
-  return `<div class="deck" id="deck-${r.id}" aria-label="這首歌的 ${n} 則發文">${items.map((it,i)=>{ const t=allTasks().find(x=>x.id===it.task); const done=t?st(t).done:false;
+  return `<div class="deck" id="deck-${r.id}" aria-label="這集的 ${n} 則發文">${items.map((it,i)=>{ const t=allTasks().find(x=>x.id===it.task); const done=t?st(t).done:false;
     const sx=(i-mid)*4, sr=(i-mid)*-4, fx=`calc(${(i-mid).toFixed(2)} * var(--gap))`, fy=Math.abs(i-mid)*6, fr=(i-mid)*3;
     return `<div class="dcard ${done?"done":""}" style="--sx:${sx}px;--sr:${sr}deg;--fx:${fx};--fy:${fy}px;--fr:${fr}deg;--z:${n-i};--k:${i}" title="${esc(it.what)}">
       <span class="chipx ${esc(it.platform)}">${esc(it.platform)}</span>
       <div class="thumb"><div class="frame ${frameOf(it)}"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#catFace"/></svg></div></div>
-      <span class="cap">${frameOf(it)==="f169"?"歌詞影片":frameOf(it)==="f45"?"輪播":it.platform==="YT"?"Short":"Reel"}</span><span class="when">${esc(it.when.replace(/（.*/,""))}</span></div>`; }).join("")}</div>
-  <p class="deckhint">一首歌就這 ${n} 則，做完的會打勾</p>`;
+      <span class="cap">${frameOf(it)==="f169"?(/歌單/.test(it.what)?"歌單長片":"歌詞影片"):frameOf(it)==="f45"?"輪播":it.platform==="YT"?"Short":"Reel"}</span><span class="when">${esc(it.when.replace(/（.*/,""))}</span></div>`; }).join("")}</div>
+  <p class="deckhint">這集就這 ${n} 則，做完的會打勾</p>`;
 }
 function viewRelease(){
   if (!relScope || !songList().some(s=>s.id===relScope)) relScope = (activeSong()||songList()[0]||{}).id;
   const r = songList().find(s=>s.id===relScope);
   const songsOnly = scopes().filter(s=>s.id!=="channel");
-  const tabs = `<div class="songtabs" role="tablist" aria-label="切換歌曲">${songsOnly.map(s=>{ const ts=songPhases(s).flatMap(p=>p.tasks); const n=ts.length,d=ts.filter(t=>st(t).done).length;
+  const tabs = `<div class="songtabs" role="tablist" aria-label="切換集數">${songsOnly.map(s=>{ const ts=songPhases(s).flatMap(p=>p.tasks); const n=ts.length,d=ts.filter(t=>st(t).done).length;
     return `<button class="songtab ${s.status}" role="tab" aria-selected="${relScope===s.id}" data-relscope="${s.id}"><span class="spill ${s.status}">${STATUS[s.status]}</span><b>${esc(s.title)}</b><small>${esc(fmtD(s.t,false))}・${d}/${n}</small></button>`; }).join("")}</div>`;
-  if (!r) return `<p class="page-sub">還沒有歌曲。</p>`;
+  if (!r) return `<p class="page-sub">還沒有歌單。</p>`;
   const sch = songSchedule(r); const copies = r.copy || [];
-  copyStore["ask-"+r.id] = `這是我 Mellow Meow 頻道的下一首歌〈${r.title}〉，預計 ${fmtD(r.t)} 首播。請照網站的發布公式和品牌語氣，幫我產出：標題＋縮圖字＋說明欄、置頂留言、Short 字卡、Reel 文案、IG 輪播 7 張的內容和文案。\n（歌詞／歌曲感覺：在這裡貼上）`;
-  return `<p class="page-sub">一首歌，每個平台最多兩則。上方切換歌曲，文案按「複製」就能貼。</p>${tabs}
+  copyStore["ask-"+r.id] = r.kind==="playlist" ? `這是我 Mellow Meow 頻道的下一集「${r.title}」，預計 ${fmtD(r.t)} 首播。請照網站的發布公式和品牌語氣（輕鬆、帶一點雀躍），幫我產出：這集情境、Suno 風格 Prompt、約 18 首曲目清單、歌單主視覺 GPT Prompt、標題三選一＋縮圖字、說明欄、DJ 置頂留言、3 支 Short／Reel 字卡。\n（想要的情境／挑到的「一句話」留言：在這裡貼上）` : `這是我 Mellow Meow 頻道的下一首歌〈${r.title}〉，預計 ${fmtD(r.t)} 首播。請照網站的發布公式和品牌語氣，幫我產出：標題＋縮圖字＋說明欄、置頂留言、Short 字卡、Reel 文案。\n（歌詞／歌曲感覺：在這裡貼上）`;
+  return `<p class="page-sub">每隔週五一集下班歌單：YT 長片＋每週 2 支短片。上方切換集數，文案按「複製」就能貼。</p>${tabs}
   <div class="book">
     <div class="rings" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
     <div class="pagecard"><div class="stickyside">
@@ -893,10 +893,10 @@ function viewRelease(){
     </div></div>
     <div class="pagecard">
       <span class="label"><i></i>〈${esc(r.title)}〉文案</span>
-      ${copies.length ? copies.map((c,i)=>cblock(c.label,c.text,c.platform,`${r.id}-${i}`)).join("") : `<div class="emptyd" style="padding:24px 6px">${catSVG("cat4")}<p style="margin:6px 0 14px">這首歌的文案還沒寫。<br>歌做好之後，把歌詞貼給 Claude 一起產出。</p><button class="btn small accent copy" data-copy="ask-${r.id}">複製請求給 Claude</button></div>`}
+      ${copies.length ? copies.map((c,i)=>cblock(c.label,c.text,c.platform,`${r.id}-${i}`)).join("") : `<div class="emptyd" style="padding:24px 6px">${catSVG("cat4")}<p style="margin:6px 0 14px">這集的內容還沒寫。<br>先和 Claude 決定情境，再一起產出全部文案。</p><button class="btn small accent copy" data-copy="ask-${r.id}">複製請求給 Claude</button></div>`}
     </div>
   </div>
-  <section class="card" style="margin-top:22px"><span class="label"><i></i>每首歌的發布公式</span><ol class="formula">${D.formula.map(f=>`<li>${esc(f)}</li>`).join("")}</ol></section>
+  <section class="card" style="margin-top:22px"><span class="label"><i></i>每集歌單的發布公式</span><ol class="formula">${D.formula.map(f=>`<li>${esc(f)}</li>`).join("")}</ol></section>
   ${D.carouselFormula ? `<section class="card" style="margin-top:18px"><span class="label"><i></i>IG 輪播的固定架構（7 張）</span><ol class="formula">${D.carouselFormula.map(f=>`<li>${esc(f)}</li>`).join("")}</ol></section>` : ""}`;
 }
 
@@ -1149,14 +1149,14 @@ function summary(forPaste){
   const line = t => { const s=st(t); return `${s.done?"✅":"⬜"} [${t.id}] ${t.title}${s.note?`（筆記：${s.note.replace(/\n/g," ")}）`:""}`; };
   L.push("\n＝＝ 頻道 ＝＝");
   channelPhases().forEach(p=>{ L.push(`【${p.title}】${p.sub||""}`); p.tasks.forEach(t=>L.push(line(t))); });
-  songList().filter(s=>!s.demo).forEach(s=>{ L.push(`\n＝＝ 歌曲〈${s.title}〉｜${STATUS[s.status]}｜首播 ${fmtD(s.t)} ＝＝`); songPhases(s).map(withCustom).forEach(p=>{ L.push(`【${p.title}】${p.sub||""}`); p.tasks.forEach(t=>L.push(line(t))); }); });
+  songList().filter(s=>!s.demo).forEach(s=>{ L.push(`\n＝＝ ${s.kind==="playlist"?"歌單":"歌曲"}〈${s.title}〉｜${STATUS[s.status]}｜首播 ${fmtD(s.t)} ＝＝`); songPhases(s).map(withCustom).forEach(p=>{ L.push(`【${p.title}】${p.sub||""}`); p.tasks.forEach(t=>L.push(line(t))); }); });
   if(S.notes.length){ L.push("\n【筆記】"); S.notes.slice(0,15).forEach(n=>L.push(`- ${new Date(n.t).toLocaleDateString("zh-TW")}：${(n.text||"").replace(/\n/g," ")}${n.img?"（附圖）":""}${n.link?`（連結：${n.link}）`:""}`)); }
   return L.join("\n");
 }
 
 
 /* ---------- 問 Claude ---------- */
-const QUICK=["我今天只有 30 分鐘，先做什麼？","幫我想 3 句這週短片的字卡","幫我把挑好的「一句話」變成歌詞方向","看我的筆記，數據有什麼問題？"];
+const QUICK=["我今天只有 30 分鐘，先做什麼？","幫我想 3 句這週短片的字卡","幫我想下一集歌單的情境","看我的筆記，數據有什麼問題？"];
 function renderChat(){
   $("#quickAsks").innerHTML = QUICK.map(q=>`<button data-q="${esc(q)}">${esc(q)}</button>`).join("");
   const body=$("#chatBody");

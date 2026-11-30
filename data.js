@@ -5,15 +5,15 @@
    （對應方式是每個項目的 id，請不要隨意更改 id）。
    ========================================================= */
 window.MM_DATA = {
-  version: "2026.11.25-1",
-  updated: "2026-11-25",
+  version: "2026.11.30-1",
+  updated: "2026-11-30",
 
   rules: [
     "11/25 起轉型：主力格式改成每隔週五 21:00 一集「下班歌單」（約 1 小時），單曲收進歌單裡，不再單獨發歌詞影片。",
     "歌單基調：輕鬆、帶一點興奮和雀躍，像下班路上腳步突然變輕（參考 imase〈NIGHT DANCER〉的律動感）。",
     "每集：YT 1 支歌單長片＋每週 2 支 Short；IG 每週 2 支 Reel（和 Short 同一支）。IG 歌詞輪播先暫停，IG 粉絲到 300 人再恢復。",
     "人味：說明欄、置頂留言、曲目表都用「慢喵電台 DJ」的口吻寫，每集放一句你自己當天下班的真實小事。",
-    "互動先從低門檻開始（IG 限動投票）；「一句話」留言照收，挑到的會寫進歌單裡的新歌，並在說明欄標註。",
+    "互動先從低門檻開始（IG 限動投票）；「一句話」留言照收，挑到的會寫進下一集的歌詞，並在說明欄標註。",
     "語氣像在超市後門一起放空的同事：不勵志、不雞湯、有點累但會笑。不講創作過程。"
   ],
 
@@ -83,7 +83,7 @@ window.MM_DATA = {
       title: "長期節奏",
       sub: "照這個節奏走",
       tasks: [
-        { id: "e1", title: "每隔週五 21:00 一集「下班歌單」（約 1 小時），照「發布公式」走", tag: "固定", detail: "每集約 18 首，可以包含 1–2 首有歌詞的新歌當主打。" },
+        { id: "e1", title: "每隔週五 21:00 一集「下班歌單」（約 1 小時），照「發布公式」走", tag: "固定", detail: "每集約 18 首，每一首都有歌詞（英文、好跟唱），男女聲輪流。" },
         { id: "e2", title: "每週 2 支 Short／Reel（同一支短片，YT 和 IG 都發）", tag: "固定", detail: "Shorts 是目前唯一有自然流量的地方。每支 15 秒，一句上班族台詞＋一段律動，結尾導到完整歌單。" },
         { id: "e3", title: "La La 上架 Spotify / Apple Music", tag: "串流", detail: "建議用 DistroKid，上傳時勾選 AI Credits，不要開 YouTube Content ID。之後可以把整集歌單做成專輯上架。" },
         { id: "e4", title: "12/31（四）看 4 週實驗結果：歌單平均觀看時長、Shorts 觀看數、新增訂閱", tag: "數據", detail: "有起色就繼續；沒起色，回頭調標題和情境。" }
@@ -496,11 +496,11 @@ Mellow Meow 第二首歌〈Still On〉
           title: "準備",
           sub: "12/4（五）之前，照順序做",
           tasks: [
-            { id: "pl1-b1", title: "Suno 生成並挑出 18 首（含 1–2 首有歌詞的主打）", tag: "11/29（日）前・音樂", detail: "風格 Prompt 和 18 首的曲目清單在「發布」分頁。每首先在 Suno 線上試聽，確定要用再下載（WAV），省下載額度。La La 放最後一首當收尾，Still On 放中段。", steps: ["到「發布」分頁複製共用風格 Prompt", "照曲目清單一首一首生成，每首挑一個版本", "確定 18 首後再下載 WAV", "檔名照順序改成 01_曲名.wav"] },
-            { id: "pl1-b2", title: "歌單主視覺（16:9）：GPT 生成，黑貓在夜晚的街上", tag: "11/29（日）前・視覺", detail: "長片畫面和 YT 縮圖都用這張。GPT Prompt 在「發布」分頁。" },
-            { id: "pl1-b3", title: "把 18 首音檔和主視覺傳給 Claude", tag: "11/30（一）前・交件", detail: "在 Meow and Motion 專案的對話直接傳檔案。" },
-            { id: "pl1-b4", title: "Claude 製作：1 小時歌單影片、縮圖、說明欄（含曲目時間軸）、3 支 Short", tag: "12/2（三）前・Claude", detail: "Claude 會把 18 首接起來（交叉淡入淡出、音量一致），畫面沿用唱片＋黑膠的版型，加上目前播放的曲名。" },
-            { id: "pl1-b5", title: "檢查成品，填上置頂留言裡的「今天的下班小事」", tag: "12/3（四）前・檢查", detail: "置頂留言要放一句你自己當天真實的下班小事，這是頻道的人味來源。" },
+            { id: "pl1-b1", title: "Suno 生成 16 首新歌（每首都有歌詞），加上 Still On、La La 共 18 首", tag: "12/1（二）晚上前・音樂", detail: "每首的 Styles 和歌詞都在「發布」分頁，一首一個區塊，複製貼上即可。用 Custom 模式。先線上試聽，確定再下載 WAV，省下載額度。", steps: ["Suno → Create → Custom", "「發布」分頁每首的區塊：上半段貼到 Styles，下半段貼到 Lyrics", "Exclude Styles 貼共用的那一行", "每首生成 2 個版本挑 1 個，確定 16 首後再下載 WAV", "檔名照順序改成 01_曲名.wav"] },
+            { id: "pl1-b2", title: "歌單主視覺（16:9）：GPT 生成，黑貓在夜晚的街上", tag: "12/1（二）前・視覺", detail: "長片畫面和 YT 縮圖都用這張。GPT Prompt 在「發布」分頁。" },
+            { id: "pl1-b3", title: "把 18 首音檔和主視覺傳給 Claude", tag: "12/2（三）早上前・交件", detail: "在 Meow and Motion 專案的對話直接傳檔案。" },
+            { id: "pl1-b4", title: "Claude 製作：1 小時歌單影片、縮圖、說明欄（含曲目時間軸）、3 支 Short", tag: "12/3（四）中午前・Claude", detail: "Claude 會把 18 首接起來（交叉淡入淡出、音量一致），畫面沿用唱片＋黑膠的版型，加上目前播放的曲名。" },
+            { id: "pl1-b5", title: "檢查成品，填上置頂留言裡的「今天的下班小事」", tag: "12/3（四）下午・檢查", detail: "置頂留言要放一句你自己當天真實的下班小事，這是頻道的人味來源。" },
             { id: "pl1-b6", title: "上傳並排定首播 12/4（五）21:00", tag: "12/3（四）晚上・YT", steps: ["YouTube 工作室 → 建立 → 上傳影片", "貼上標題、說明欄（含曲目時間軸）、標籤；上傳縮圖", "變造或合成內容：選「是」", "加入播放清單「Mellow Meow 下班歌單」", "排定時間 → 設為首播 → 12/4（五）21:00"] }
           ]
         },
@@ -538,39 +538,908 @@ Mellow Meow 第二首歌〈Still On〉
 長度：約 18 首、55–60 分鐘。前段慢慢熱起來，中段最輕快，最後 3 首放慢收尾。`
         },
         {
-          label: "Suno 共用風格 Prompt（Styles，每首都貼）",
+          label: "Suno 使用方式＋共用 Prompt",
           platform: "Suno",
-          text: `neo city pop, chill funk groove, 100-106 BPM, bouncy bassline, clean funky guitar cutting, warm Rhodes, soft synth pads, crisp drums with light handclaps, night city lights, playful and upbeat but relaxed, feel-good, smooth airy vocals
+          text: `每首的 Styles 都是「共用基底＋這首的 BPM 和人聲」，已經組好放在下面各首的區塊裡。
 
-Exclude Styles：
+共用基底：
+neo city pop, chill funk groove, bouncy bassline, clean funky guitar cutting, warm Rhodes, soft synth pads, crisp drums, light handclaps, night city lights, playful, upbeat but relaxed, feel-good, English lyrics
+
+Exclude Styles（每首都貼）：
 heavy rock, distorted guitar, EDM drop, trap hi-hats, sad ballad, orchestral, screaming
 
 小提醒：
-・純音樂的曲子打開 Instrumental
-・有歌詞的主打用 Custom 模式，貼上歌詞
+・一律用 Custom 模式，不要開 Instrumental
+・男聲、女聲、合唱輪流，聽一整小時才不會膩
 ・Suno 不能寫歌手名字，只寫風格`
         },
         {
-          label: "曲目清單（18 首，照順序生成）",
+          label: "曲目清單（18 首，每首都有歌詞）",
           platform: "Suno",
-          text: `01 Clock Out｜純音樂｜102 BPM，開場：吉他刷弦慢慢進來
-02 Elevator Down｜純音樂｜104 BPM，電梯往下的輕快感，加一點口哨 synth
-03 Green Light｜純音樂｜106 BPM，過馬路的綠燈，鼓組更跳
-04 Still On｜原曲｜（已完成）
-05 Convenience Glow｜純音樂｜100 BPM，便利商店的光，Rhodes 主旋律
-06 Read Later｜有歌詞・新主打｜104 BPM，主題：訊息先已讀，明天再回
-07 Neon Steps｜純音樂｜108 BPM，霓虹燈下的腳步，貝斯更突出
-08 Bus No.21｜純音樂｜102 BPM，公車窗外的夜景，柔和 pad
-09 Lucky Snack｜純音樂｜106 BPM，買到最後一個布丁的小確幸，拍手聲
-10 Off Duty｜有歌詞・新主打｜105 BPM，主題：手機調成勿擾的那一秒
-11 Rooftop Breeze｜純音樂｜100 BPM，頂樓吹風，薩克斯風點綴
-12 Midnight Errands｜純音樂｜104 BPM，深夜去買衛生紙也很開心
-13 Weekend Loading｜純音樂｜108 BPM，週五晚上，整張最雀躍的一首
-14 Half Price Sushi｜純音樂｜102 BPM，超市半價壽司，俏皮的鍵盤
-15 Window Seat｜純音樂｜98 BPM，開始放慢
-16 Shower Thoughts｜純音樂｜95 BPM，洗完澡，Lo-fi 一點
-17 Couch Mode｜純音樂｜92 BPM，攤在沙發，柔和的吉他
-18 La La｜原曲｜（已完成，收尾）`
+          text: `01 Clock Out｜打卡的那一秒｜102 BPM・女聲
+02 Elevator Down｜電梯往下，心情往上｜104 BPM・男聲
+03 Green Light｜過馬路的綠燈｜106 BPM・合唱
+04 Still On｜原曲（已完成）
+05 Convenience Glow｜便利商店的光｜100 BPM・男聲
+06 Read Later｜訊息先已讀，明天再回｜104 BPM・女聲
+07 Neon Steps｜霓虹燈下的腳步｜108 BPM・男聲
+08 Bus No.21｜公車窗外的夜景｜102 BPM・女聲
+09 Lucky Snack｜買到最後一個布丁｜106 BPM・合唱
+10 Off Duty｜把上班的自己掛起來｜105 BPM・男聲
+11 Rooftop Breeze｜頂樓吹風｜100 BPM・女聲
+12 Midnight Errands｜深夜出門買衛生紙｜104 BPM・男聲
+13 Weekend Loading｜週五晚上，整張最雀躍｜108 BPM・合唱
+14 Half Price Sushi｜超市半價壽司｜102 BPM・女聲
+15 Window Seat｜捷運窗邊，開始放慢｜98 BPM・男聲
+16 Shower Thoughts｜洗完澡的胡思亂想｜95 BPM・女聲
+17 Couch Mode｜攤在沙發｜92 BPM・男聲
+18 La La｜原曲（已完成，收尾）
+
+前段慢慢熱起來 → 13 Weekend Loading 最雀躍 → 15–17 放慢收尾`
+        },
+        {
+          label: "01 Clock Out｜打卡的那一秒",
+          platform: "Suno",
+          text: `[Styles]
+neo city pop, chill funk groove, bouncy bassline, clean funky guitar cutting, warm Rhodes, soft synth pads, crisp drums, light handclaps, night city lights, playful, upbeat but relaxed, feel-good, English lyrics, 102 BPM, bright airy female vocals, guitar strum intro
+
+[Lyrics]
+[Verse 1]
+Last email sent, I hit the switch
+Coat on my arm, I'm feeling rich
+Not in money, just in time
+The rest of today is finally mine
+
+[Pre-Chorus]
+Badge goes beep, the door swings wide
+There's a little bounce in my stride
+
+[Chorus]
+Clock out, clock out
+Leave it all on the desk somehow
+Clock out, clock out
+Nobody needs me right now
+
+[Verse 2]
+City's humming, lights come on
+Half the worries already gone
+Earbuds in, the bass kicks low
+Every step says take it slow
+
+[Pre-Chorus]
+Badge goes beep, the door swings wide
+There's a little bounce in my stride
+
+[Chorus]
+Clock out, clock out
+Leave it all on the desk somehow
+Clock out, clock out
+Nobody needs me right now
+
+[Bridge]
+Tomorrow can wait in line
+Tonight I'm running on my own time
+
+[Final Chorus]
+Clock out, clock out
+Leave it all on the desk somehow
+Clock out, clock out
+Nobody needs me right now
+Clock out, clock out
+Hear the whole street singing loud
+
+[Outro]
+Clock out (clock out)`
+        },
+        {
+          label: "02 Elevator Down｜電梯往下，心情往上",
+          platform: "Suno",
+          text: `[Styles]
+neo city pop, chill funk groove, bouncy bassline, clean funky guitar cutting, warm Rhodes, soft synth pads, crisp drums, light handclaps, night city lights, playful, upbeat but relaxed, feel-good, English lyrics, 104 BPM, smooth warm male vocals, whistle synth hook
+
+[Lyrics]
+[Verse 1]
+Twelve, eleven, counting down
+Loosen up my collar now
+Mirror shows a tired face
+But it's smiling anyway
+
+[Pre-Chorus]
+Ding, the doors begin to part
+Something's lifting in my heart
+
+[Chorus]
+Going down, but I'm feeling up
+Elevator down, and that's enough
+Every floor a little lighter
+Every floor the night gets brighter
+
+[Verse 2]
+Strangers staring at their phones
+Everybody heading home
+Someone hums a tune I know
+Floor by floor, we let it go
+
+[Pre-Chorus]
+Ding, the doors begin to part
+Something's lifting in my heart
+
+[Chorus]
+Going down, but I'm feeling up
+Elevator down, and that's enough
+Every floor a little lighter
+Every floor the night gets brighter
+
+[Bridge]
+Ground floor, open air
+Night is waiting for me there
+
+[Final Chorus]
+Going down, but I'm feeling up
+Elevator down, and that's enough
+Every floor a little lighter
+Every floor the night gets brighter
+Going down, going down
+Never felt so high off the ground
+
+[Outro]
+Going down (going down)`
+        },
+        {
+          label: "03 Green Light｜過馬路的綠燈",
+          platform: "Suno",
+          text: `[Styles]
+neo city pop, chill funk groove, bouncy bassline, clean funky guitar cutting, warm Rhodes, soft synth pads, crisp drums, light handclaps, night city lights, playful, upbeat but relaxed, feel-good, English lyrics, 106 BPM, male and female duet vocals, punchy drums
+
+[Lyrics]
+[Verse 1]
+Standing at the crossing, counting red
+Fifty seconds, songs inside my head
+Taxi horns and scooter lights
+Everybody's ready for the night
+
+[Pre-Chorus]
+Three, two, one, here it comes
+Feel it tapping like a drum
+
+[Chorus]
+Green light, go, go
+Cross the street on a little glow
+Green light, go, go
+Every signal says hello
+
+[Verse 2]
+Coffee in my hand gone cold
+I don't care, I'm feeling bold
+Little green man walking fast
+Guess the workday's in the past
+
+[Pre-Chorus]
+Three, two, one, here it comes
+Feel it tapping like a drum
+
+[Chorus]
+Green light, go, go
+Cross the street on a little glow
+Green light, go, go
+Every signal says hello
+
+[Bridge]
+Red can stop the cars all day
+But it can't stop me feeling this way
+
+[Final Chorus]
+Green light, go, go
+Cross the street on a little glow
+Green light, go, go
+Every signal says hello
+Green light, all the way
+Nothing's standing in my way today
+
+[Outro]
+Go, go (green light)`
+        },
+        {
+          label: "05 Convenience Glow｜便利商店的光",
+          platform: "Suno",
+          text: `[Styles]
+neo city pop, chill funk groove, bouncy bassline, clean funky guitar cutting, warm Rhodes, soft synth pads, crisp drums, light handclaps, night city lights, playful, upbeat but relaxed, feel-good, English lyrics, 100 BPM, gentle warm male vocals, Rhodes lead, door chime
+
+[Lyrics]
+[Verse 1]
+Door chime rings my favorite song
+Bright white light where I belong
+Rows of snacks lined up to say
+Hey, you made it through the day
+
+[Pre-Chorus]
+Hot buns turning, coffee steam
+This is someone's simple dream
+
+[Chorus]
+In the convenience glow
+Every face is soft and slow
+Twenty-four hours, always on
+A little light when the sun is gone
+
+[Verse 2]
+Clerk says evening with a smile
+So I browse around a while
+Pudding, milk tea, something sweet
+Tiny treasures I can eat
+
+[Pre-Chorus]
+Hot buns turning, coffee steam
+This is someone's simple dream
+
+[Chorus]
+In the convenience glow
+Every face is soft and slow
+Twenty-four hours, always on
+A little light when the sun is gone
+
+[Bridge]
+Out the door, the night is cold
+But I've got something warm to hold
+
+[Final Chorus]
+In the convenience glow
+Every face is soft and slow
+Twenty-four hours, always on
+A little light when the sun is gone
+Convenience glow
+You're the only place I need to go
+
+[Outro]
+Convenience glow (glow)`
+        },
+        {
+          label: "06 Read Later｜訊息先已讀，明天再回",
+          platform: "Suno",
+          text: `[Styles]
+neo city pop, chill funk groove, bouncy bassline, clean funky guitar cutting, warm Rhodes, soft synth pads, crisp drums, light handclaps, night city lights, playful, upbeat but relaxed, feel-good, English lyrics, 104 BPM, playful light female vocals, groovy bass
+
+[Lyrics]
+[Verse 1]
+Phone keeps buzzing in my bag
+Group chat's got another tag
+Boss sent one more quick request
+But tonight I need a rest
+
+[Pre-Chorus]
+I see you, I see you
+But I'm off the clock, it's true
+
+[Chorus]
+Read later, read later
+You'll get your answer in the morning
+Read later, read later
+Tonight I'm gone without a warning
+
+[Verse 2]
+Seen at nine, yeah, that was me
+Now I'm switching to leave me be
+Noodles waiting, show is on
+Every notification gone
+
+[Pre-Chorus]
+I see you, I see you
+But I'm off the clock, it's true
+
+[Chorus]
+Read later, read later
+You'll get your answer in the morning
+Read later, read later
+Tonight I'm gone without a warning
+
+[Bridge]
+It's not that I don't care at all
+I just need one night with no calls
+
+[Final Chorus]
+Read later, read later
+You'll get your answer in the morning
+Read later, read later
+Tonight I'm gone without a warning
+Read later, it's okay
+Everything can wait a day
+
+[Outro]
+Read later (later)`
+        },
+        {
+          label: "07 Neon Steps｜霓虹燈下的腳步",
+          platform: "Suno",
+          text: `[Styles]
+neo city pop, chill funk groove, bouncy bassline, clean funky guitar cutting, warm Rhodes, soft synth pads, crisp drums, light handclaps, night city lights, playful, upbeat but relaxed, feel-good, English lyrics, 108 BPM, confident smooth male vocals, prominent slap bass
+
+[Lyrics]
+[Verse 1]
+Neon signs in pink and blue
+Flashing like they know I'm through
+Shoes are tapping on the street
+City's got a steady beat
+
+[Pre-Chorus]
+Left, right, feeling light
+Every sign is shining bright
+
+[Chorus]
+Neon steps, neon steps
+Dancing home with no regrets
+Neon steps, neon steps
+Best part of the day is next
+
+[Verse 2]
+Window shopping, nothing bought
+Just enjoying every thought
+Ramen smoke and laughing crowds
+Music spilling, playing loud
+
+[Pre-Chorus]
+Left, right, feeling light
+Every sign is shining bright
+
+[Chorus]
+Neon steps, neon steps
+Dancing home with no regrets
+Neon steps, neon steps
+Best part of the day is next
+
+[Bridge]
+Light me up, light me up
+One more block is not enough
+
+[Final Chorus]
+Neon steps, neon steps
+Dancing home with no regrets
+Neon steps, neon steps
+Best part of the day is next
+Neon steps, take me home
+Down the long way, all alone
+
+[Outro]
+Neon steps (neon steps)`
+        },
+        {
+          label: "08 Bus No.21｜公車窗外的夜景",
+          platform: "Suno",
+          text: `[Styles]
+neo city pop, chill funk groove, bouncy bassline, clean funky guitar cutting, warm Rhodes, soft synth pads, crisp drums, light handclaps, night city lights, playful, upbeat but relaxed, feel-good, English lyrics, 102 BPM, soft breathy female vocals, mellow pads
+
+[Lyrics]
+[Verse 1]
+Window seat on the 21
+Watching the city come undone
+Headlights streaming like a tide
+Forehead resting on the side
+
+[Pre-Chorus]
+Every stop, the doors sigh
+Someone waves a soft goodbye
+
+[Chorus]
+Ride, ride, 21
+Carry me home when the day is done
+Ride, ride, slow and sweet
+Fifteen stops and one warm seat
+
+[Verse 2]
+Little kid sings next to mom
+Driver's humming the same song
+Lights go by in golden lines
+Every one of us is fine
+
+[Pre-Chorus]
+Every stop, the doors sigh
+Someone waves a soft goodbye
+
+[Chorus]
+Ride, ride, 21
+Carry me home when the day is done
+Ride, ride, slow and sweet
+Fifteen stops and one warm seat
+
+[Bridge]
+No need to drive, no need to steer
+Let the city bring me near
+
+[Final Chorus]
+Ride, ride, 21
+Carry me home when the day is done
+Ride, ride, slow and sweet
+Fifteen stops and one warm seat
+Ride, ride, 21
+Almost home, almost done
+
+[Outro]
+Ride, ride (21)`
+        },
+        {
+          label: "09 Lucky Snack｜買到最後一個布丁",
+          platform: "Suno",
+          text: `[Styles]
+neo city pop, chill funk groove, bouncy bassline, clean funky guitar cutting, warm Rhodes, soft synth pads, crisp drums, light handclaps, night city lights, playful, upbeat but relaxed, feel-good, English lyrics, 106 BPM, cute playful duet vocals, handclaps, bouncy keys
+
+[Lyrics]
+[Verse 1]
+One pudding left upon the shelf
+I grabbed it for my lucky self
+Buy one, get one, what a deal
+That's the biggest win I feel
+
+[Pre-Chorus]
+Small things, small things
+Funny how much joy they bring
+
+[Chorus]
+Lucky snack, lucky snack
+Bad day? Nah, I'm taking it back
+Lucky snack, lucky snack
+Little sweet to keep me on track
+
+[Verse 2]
+Stamp card full, a free ice cream
+Life is better than it seems
+Peel the lid and take a bite
+Everything feels just right
+
+[Pre-Chorus]
+Small things, small things
+Funny how much joy they bring
+
+[Chorus]
+Lucky snack, lucky snack
+Bad day? Nah, I'm taking it back
+Lucky snack, lucky snack
+Little sweet to keep me on track
+
+[Bridge]
+Some days you win the prize
+Some days the prize is pudding size
+
+[Final Chorus]
+Lucky snack, lucky snack
+Bad day? Nah, I'm taking it back
+Lucky snack, lucky snack
+Little sweet to keep me on track
+Lucky snack, here's to that
+Tiny wins and a happy cat
+
+[Outro]
+Lucky snack (yeah)`
+        },
+        {
+          label: "10 Off Duty｜把上班的自己掛起來",
+          platform: "Suno",
+          text: `[Styles]
+neo city pop, chill funk groove, bouncy bassline, clean funky guitar cutting, warm Rhodes, soft synth pads, crisp drums, light handclaps, night city lights, playful, upbeat but relaxed, feel-good, English lyrics, 105 BPM, relaxed charming male vocals, funky guitar
+
+[Lyrics]
+[Verse 1]
+Take the badge off, fold the smile
+Hang my work self up a while
+Hair comes down, I kick my shoes
+Nothing left for me to lose
+
+[Pre-Chorus]
+Nine to six was someone else
+Now I'm back to being myself
+
+[Chorus]
+Off duty, off duty
+Not a manager, just me
+Off duty, off duty
+Dancing in the street for free
+
+[Verse 2]
+Polite voice, I let it go
+Say what's on my mind, you know
+Sing off-key and walk too slow
+Out of office, here I go
+
+[Pre-Chorus]
+Nine to six was someone else
+Now I'm back to being myself
+
+[Chorus]
+Off duty, off duty
+Not a manager, just me
+Off duty, off duty
+Dancing in the street for free
+
+[Bridge]
+Tomorrow I'll wear it all again
+But the real me's out till then
+
+[Final Chorus]
+Off duty, off duty
+Not a manager, just me
+Off duty, off duty
+Dancing in the street for free
+Off duty, off duty
+This is who I'm meant to be
+
+[Outro]
+Off duty (off duty)`
+        },
+        {
+          label: "11 Rooftop Breeze｜頂樓吹風",
+          platform: "Suno",
+          text: `[Styles]
+neo city pop, chill funk groove, bouncy bassline, clean funky guitar cutting, warm Rhodes, soft synth pads, crisp drums, light handclaps, night city lights, playful, upbeat but relaxed, feel-good, English lyrics, 100 BPM, airy female vocals, soft saxophone fills
+
+[Lyrics]
+[Verse 1]
+Took the stairs up to the top
+Where the noise begins to stop
+Laundry flapping, sky so wide
+Blowing every thought aside
+
+[Pre-Chorus]
+Hold a can, lean on the rail
+Let the evening tell its tale
+
+[Chorus]
+Rooftop breeze, rooftop breeze
+Blow away my yes sir, please
+Rooftop breeze, let me be
+Up here no one's calling me
+
+[Verse 2]
+Tiny cars and tiny lights
+Look so gentle from this height
+All the stress that felt so tall
+From up here, it's oh so small
+
+[Pre-Chorus]
+Hold a can, lean on the rail
+Let the evening tell its tale
+
+[Chorus]
+Rooftop breeze, rooftop breeze
+Blow away my yes sir, please
+Rooftop breeze, let me be
+Up here no one's calling me
+
+[Bridge]
+Close my eyes, breathe it in
+Let the quiet night begin
+
+[Final Chorus]
+Rooftop breeze, rooftop breeze
+Blow away my yes sir, please
+Rooftop breeze, let me be
+Up here no one's calling me
+Rooftop breeze, carry me
+Somewhere soft and wild and free
+
+[Outro]
+Rooftop breeze (breeze)`
+        },
+        {
+          label: "12 Midnight Errands｜深夜出門買衛生紙",
+          platform: "Suno",
+          text: `[Styles]
+neo city pop, chill funk groove, bouncy bassline, clean funky guitar cutting, warm Rhodes, soft synth pads, crisp drums, light handclaps, night city lights, playful, upbeat but relaxed, feel-good, English lyrics, 104 BPM, easygoing male vocals, quirky synth
+
+[Lyrics]
+[Verse 1]
+Out of tissues, out of bread
+Hoodie pulled over my head
+Slippers slapping down the block
+Nearly midnight by the clock
+
+[Pre-Chorus]
+No one's here to see my face
+Midnight's such a funny place
+
+[Chorus]
+Midnight errands, little run
+Somehow it's become my fun
+Midnight errands, me and the moon
+Humming my own silly tune
+
+[Verse 2]
+Laundry spinning, washer hums
+Counting coins and chewing gum
+Streetlight buzzing like a friend
+Wish this walk would never end
+
+[Pre-Chorus]
+No one's here to see my face
+Midnight's such a funny place
+
+[Chorus]
+Midnight errands, little run
+Somehow it's become my fun
+Midnight errands, me and the moon
+Humming my own silly tune
+
+[Bridge]
+Shopping list said three things
+Bag says seven, guess who wins
+
+[Final Chorus]
+Midnight errands, little run
+Somehow it's become my fun
+Midnight errands, me and the moon
+Humming my own silly tune
+Midnight errands, nearly done
+Who knew chores could be this fun
+
+[Outro]
+Midnight run (midnight run)`
+        },
+        {
+          label: "13 Weekend Loading｜週五晚上，整張最雀躍",
+          platform: "Suno",
+          text: `[Styles]
+neo city pop, chill funk groove, bouncy bassline, clean funky guitar cutting, warm Rhodes, soft synth pads, crisp drums, light handclaps, night city lights, playful, upbeat but relaxed, feel-good, English lyrics, 108 BPM, energetic male and female duet vocals, big handclaps, brightest track
+
+[Lyrics]
+[Verse 1]
+Friday evening, sun is low
+Calendar's empty, row by row
+Two whole days that I can waste
+Lazy plans and no more haste
+
+[Pre-Chorus]
+Ninety-nine percent
+Every worry's paid and spent
+
+[Chorus]
+Weekend loading, loading
+Can you feel the good times flowing
+Weekend loading, ready, set
+Best two days we haven't had yet
+
+[Verse 2]
+Text my friends, what's the plan
+Nothing is the best we can
+Sleeping late and eating out
+That's what life is all about
+
+[Pre-Chorus]
+Ninety-nine percent
+Every worry's paid and spent
+
+[Chorus]
+Weekend loading, loading
+Can you feel the good times flowing
+Weekend loading, ready, set
+Best two days we haven't had yet
+
+[Bridge]
+Monday's far, so far away
+Let's not even say its name
+
+[Final Chorus]
+Weekend loading, loading
+Can you feel the good times flowing
+Weekend loading, ready, set
+Best two days we haven't had yet
+Weekend loading, done, complete
+Turn it up and feel the beat
+
+[Outro]
+Loading (one hundred)`
+        },
+        {
+          label: "14 Half Price Sushi｜超市半價壽司",
+          platform: "Suno",
+          text: `[Styles]
+neo city pop, chill funk groove, bouncy bassline, clean funky guitar cutting, warm Rhodes, soft synth pads, crisp drums, light handclaps, night city lights, playful, upbeat but relaxed, feel-good, English lyrics, 102 BPM, cheeky bright female vocals, playful keys
+
+[Lyrics]
+[Verse 1]
+Eight-fifteen, the stickers fall
+Yellow labels on them all
+Salmon, tuna, half the price
+Supermarket paradise
+
+[Pre-Chorus]
+Grab a box before it's gone
+Auntie's eyeing it, game on
+
+[Chorus]
+Half price sushi, half price love
+Exactly what I'm dreaming of
+Half price sushi, fifty off
+Tonight I'm living like a boss
+
+[Verse 2]
+Soy sauce packet, chopsticks too
+Dinner fit for one or two
+Eat it on the bench outside
+Happy with my little prize
+
+[Pre-Chorus]
+Grab a box before it's gone
+Auntie's eyeing it, game on
+
+[Chorus]
+Half price sushi, half price love
+Exactly what I'm dreaming of
+Half price sushi, fifty off
+Tonight I'm living like a boss
+
+[Bridge]
+Who needs fancy restaurants
+I've got everything I want
+
+[Final Chorus]
+Half price sushi, half price love
+Exactly what I'm dreaming of
+Half price sushi, fifty off
+Tonight I'm living like a boss
+Half price sushi, same time next week
+Yellow sticker's all I seek
+
+[Outro]
+Half price (sushi)`
+        },
+        {
+          label: "15 Window Seat｜捷運窗邊，開始放慢",
+          platform: "Suno",
+          text: `[Styles]
+neo city pop, chill funk groove, bouncy bassline, clean funky guitar cutting, warm Rhodes, soft synth pads, crisp drums, light handclaps, night city lights, playful, upbeat but relaxed, feel-good, English lyrics, 98 BPM, mellow soft male vocals, laid-back groove
+
+[Lyrics]
+[Verse 1]
+Last car's empty, nearly free
+Window seat is waiting for me
+Tunnel dark, then city bright
+My reflection says goodnight
+
+[Pre-Chorus]
+Rocking softly, side to side
+Let the train decide the ride
+
+[Chorus]
+Window seat, window seat
+Watching all the lights repeat
+Window seat, slow and deep
+Rock me almost into sleep
+
+[Verse 2]
+Couples whisper, someone yawns
+Everybody's battery's gone
+Headphones playing something sweet
+Tapping slowly with my feet
+
+[Pre-Chorus]
+Rocking softly, side to side
+Let the train decide the ride
+
+[Chorus]
+Window seat, window seat
+Watching all the lights repeat
+Window seat, slow and deep
+Rock me almost into sleep
+
+[Bridge]
+Next stop is mine, I know
+Just one more song, then I'll go
+
+[Final Chorus]
+Window seat, window seat
+Watching all the lights repeat
+Window seat, slow and deep
+Rock me almost into sleep
+Window seat, almost home
+Never felt less alone
+
+[Outro]
+Window seat (seat)`
+        },
+        {
+          label: "16 Shower Thoughts｜洗完澡的胡思亂想",
+          platform: "Suno",
+          text: `[Styles]
+neo city pop, chill funk groove, bouncy bassline, clean funky guitar cutting, warm Rhodes, soft synth pads, crisp drums, light handclaps, night city lights, playful, upbeat but relaxed, feel-good, English lyrics, 95 BPM, dreamy soft female vocals, lo-fi texture
+
+[Lyrics]
+[Verse 1]
+Steam is rising, mirror's gone
+Hot water and a little song
+Washing off the meetings, mails
+Rinsing all the tiny fails
+
+[Pre-Chorus]
+Big ideas in the steam
+Shampoo bubbles, half a dream
+
+[Chorus]
+Shower thoughts, floating by
+Should I learn to bake, or fly
+Shower thoughts, soft and warm
+Safe inside my little storm
+
+[Verse 2]
+Practice what I should have said
+Win the argument in my head
+Sing the chorus way too loud
+Neighbors probably not so proud
+
+[Pre-Chorus]
+Big ideas in the steam
+Shampoo bubbles, half a dream
+
+[Chorus]
+Shower thoughts, floating by
+Should I learn to bake, or fly
+Shower thoughts, soft and warm
+Safe inside my little storm
+
+[Bridge]
+Towel on, the thoughts are gone
+Guess I'll find them later on
+
+[Final Chorus]
+Shower thoughts, floating by
+Should I learn to bake, or fly
+Shower thoughts, soft and warm
+Safe inside my little storm
+Shower thoughts, goodnight
+Tomorrow I'll get it right
+
+[Outro]
+Shower thoughts (goodnight)`
+        },
+        {
+          label: "17 Couch Mode｜攤在沙發",
+          platform: "Suno",
+          text: `[Styles]
+neo city pop, chill funk groove, bouncy bassline, clean funky guitar cutting, warm Rhodes, soft synth pads, crisp drums, light handclaps, night city lights, playful, upbeat but relaxed, feel-good, English lyrics, 92 BPM, warm hushed male vocals, soft acoustic guitar
+
+[Lyrics]
+[Verse 1]
+Sink into the cushion deep
+Halfway between awake and sleep
+Blanket on and socks so warm
+Phone face down, no alarm
+
+[Pre-Chorus]
+Lights are low, the tea is near
+Everything I want is here
+
+[Chorus]
+Couch mode, couch mode
+Shutting down my working code
+Couch mode, couch mode
+Nowhere else I need to go
+
+[Verse 2]
+Cat curled up beside my knee
+Breathing slow in time with me
+Show is playing, I don't watch
+Drifting off, I lose the plot
+
+[Pre-Chorus]
+Lights are low, the tea is near
+Everything I want is here
+
+[Chorus]
+Couch mode, couch mode
+Shutting down my working code
+Couch mode, couch mode
+Nowhere else I need to go
+
+[Bridge]
+If the world needs me tonight
+Tell it wait till morning light
+
+[Final Chorus]
+Couch mode, couch mode
+Shutting down my working code
+Couch mode, couch mode
+Nowhere else I need to go
+Couch mode, on and on
+Stay right here until the dawn
+
+[Outro]
+Couch mode (mm)`
         },
         {
           label: "歌單主視覺 GPT Prompt（16:9）",
@@ -651,7 +1520,7 @@ Short 標題格式：字卡那句＋ #下班音樂 #citypop #mellowmeow`
         sub: "{friShort} 之前",
         tasks: [
           { id: "b1", title: "和 Claude 決定這集的情境和歌單名稱", tag: "{fri-10} 前・企劃", detail: "到「發布」分頁按「複製請求給 Claude」。情境要具體，例如「週五晚上的捷運」「洗完澡不想滑手機」。有挑到的「一句話」留言也一起貼。" },
-          { id: "b2", title: "Suno 生成並挑出約 18 首（含 1–2 首有歌詞的主打）", tag: "{fri-5} 前・音樂", detail: "照 Claude 給的風格 Prompt 和曲目清單生成。先線上試聽，確定再下載 WAV，省額度。" },
+          { id: "b2", title: "Suno 生成約 18 首（每首都有歌詞）", tag: "{fri-5} 前・音樂", detail: "Claude 會先寫好每首的 Styles 和歌詞，照「發布」分頁一首一首生成。先線上試聽，確定再下載 WAV，省額度。" },
           { id: "b3", title: "歌單主視覺（16:9）", tag: "{fri-5} 前・視覺", detail: "長片畫面和縮圖都用這張。" },
           { id: "b4", title: "把音檔和主視覺傳給 Claude", tag: "{fri-4} 前・交件" },
           { id: "b5", title: "Claude 製作：1 小時歌單影片、縮圖、說明欄（含時間軸）、3 支 Short", tag: "{fri-2} 前・Claude" },
@@ -689,7 +1558,7 @@ Short 標題格式：字卡那句＋ #下班音樂 #citypop #mellowmeow`
 
   formula: [
     "選一個具體的下班情境當這集主題（週五的捷運、洗完澡、深夜便利商店…），和 Claude 定歌單名稱",
-    "Suno 用共用風格 Prompt 生成約 18 首，基調輕鬆帶點雀躍；1–2 首有歌詞的新歌當主打",
+    "Claude 寫好約 16 首新歌的歌詞和 Styles（每首都有歌詞、男女聲輪流），Suno 一首一首生成；基調輕鬆帶點雀躍",
     "先試聽再下載 WAV（省額度），同時用 GPT 做 16:9 歌單主視覺",
     "音檔＋主視覺交給 Claude：接成 1 小時長片、縮圖、說明欄（含曲目時間軸）、3 支 15 秒短片",
     "置頂留言用慢喵電台 DJ 口吻，填一句你當天真實的下班小事",

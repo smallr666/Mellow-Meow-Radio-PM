@@ -876,7 +876,7 @@ function viewRelease(){
     return `<button class="songtab ${s.status}" role="tab" aria-selected="${relScope===s.id}" data-relscope="${s.id}"><span class="spill ${s.status}">${STATUS[s.status]}</span><b>${esc(s.title)}</b><small>${esc(fmtD(s.t,false))}・${d}/${n}</small></button>`; }).join("")}</div>`;
   if (!r) return `<p class="page-sub">還沒有歌單。</p>`;
   const sch = songSchedule(r); const copies = r.copy || [];
-  copyStore["ask-"+r.id] = r.kind==="playlist" ? `這是我 Mellow Meow 頻道的下一集「${r.title}」，預計 ${fmtD(r.t)} 首播。請照網站的發布公式和品牌語氣（輕鬆、帶一點雀躍），幫我產出：這集情境、Suno 風格 Prompt、約 18 首曲目清單、歌單主視覺 GPT Prompt、標題三選一＋縮圖字、說明欄、DJ 置頂留言、3 支 Short／Reel 字卡。\n（想要的情境／挑到的「一句話」留言：在這裡貼上）` : `這是我 Mellow Meow 頻道的下一首歌〈${r.title}〉，預計 ${fmtD(r.t)} 首播。請照網站的發布公式和品牌語氣，幫我產出：標題＋縮圖字＋說明欄、置頂留言、Short 字卡、Reel 文案。\n（歌詞／歌曲感覺：在這裡貼上）`;
+  copyStore["ask-"+r.id] = r.kind==="playlist" ? `這是我 Mellow Meow 頻道的下一集「${r.title}」，預計 ${fmtD(r.t)} 首播。請照網站的發布公式和品牌語氣（輕鬆、帶一點雀躍），幫我產出：這集情境、Suno 風格 Prompt、約 18 首曲目清單和每首的歌詞與 Styles、歌單主視覺 GPT Prompt、標題三選一＋縮圖字、說明欄、DJ 置頂留言、3 支 Short／Reel 字卡。\n（想要的情境／挑到的「一句話」留言：在這裡貼上）` : `這是我 Mellow Meow 頻道的下一首歌〈${r.title}〉，預計 ${fmtD(r.t)} 首播。請照網站的發布公式和品牌語氣，幫我產出：標題＋縮圖字＋說明欄、置頂留言、Short 字卡、Reel 文案。\n（歌詞／歌曲感覺：在這裡貼上）`;
   return `<p class="page-sub">每隔週五一集下班歌單：YT 長片＋每週 2 支短片。上方切換集數，文案按「複製」就能貼。</p>${tabs}
   <div class="book">
     <div class="rings" aria-hidden="true"><i></i><i></i><i></i><i></i></div>

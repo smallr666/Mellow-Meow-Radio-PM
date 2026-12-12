@@ -5,8 +5,8 @@
    （對應方式是每個項目的 id，請不要隨意更改 id）。
    ========================================================= */
 window.MM_DATA = {
-  version: "2026.12.07-1",
-  updated: "2026-12-07",
+  version: "2026.12.12-1",
+  updated: "2026-12-12",
 
   rules: [
     "11/25 起轉型：主力格式改成每隔週五 21:00 一集「下班歌單」（約 1 小時），單曲收進歌單裡，不再單獨發歌詞影片。",
@@ -86,7 +86,7 @@ window.MM_DATA = {
         { id: "e1", title: "每隔週五 21:00 一集「下班歌單」（約 1 小時），照「發布公式」走", tag: "固定", detail: "每集約 18 首，每一首都有歌詞（英文、好跟唱），男女聲輪流。" },
         { id: "e2", title: "每週 2 支 Short／Reel（同一支短片，YT 和 IG 都發）", tag: "固定", detail: "Shorts 是目前唯一有自然流量的地方。每支 15 秒，一句上班族台詞＋一段律動，結尾導到完整歌單。" },
         { id: "e3", title: "La La 上架 Spotify / Apple Music", tag: "串流", detail: "建議用 DistroKid，上傳時勾選 AI Credits，不要開 YouTube Content ID。之後可以把整集歌單做成專輯上架。" },
-        { id: "e4", title: "1/15（五）看實驗結果（Vol.1、Vol.2 各發完一週）：歌單平均觀看時長、Shorts 觀看數、新增訂閱", tag: "數據", detail: "有起色就繼續；沒起色，回頭調標題和情境。" }
+        { id: "e4", title: "1/29（五）看實驗結果（Vol.1、Vol.2 各發完一週）：歌單平均觀看時長、Shorts 觀看數、新增訂閱", tag: "數據", detail: "有起色就繼續；沒起色，回頭調標題和情境。" }
       ]
     }
   ],
@@ -306,7 +306,7 @@ Mellow Meow 第一首歌〈La La〉
         },
         {
           id: "d4",
-          title: "收集「一句話」留言，12/28（一）前挑 3–5 則記進筆記（寫進 Vol.2 的歌詞）",
+          title: "收集「一句話」留言，1/11（一）前挑 3–5 則記進筆記（寫進 Vol.2 的歌詞）",
           tag: "互動",
           detail: "〈Still On〉的歌詞已經定了，所以 La La 和 Still On 的留言一起留給第 3 首。YT 留言和 IG 留言都看。挑的時候留下帳號名稱，下一首歌的說明欄要標註「歌詞靈感來自 @某某」。這是讓觀眾願意再留言的關鍵。"
         }
@@ -358,7 +358,7 @@ Mellow Meow 第一首歌〈La La〉
             { id: "song2-d1", title: "11/23（一）21:00 發 YT Short", tag: "YT", detail: "用 Still_On_Short.mp4，封面用 Still_On_YT-Shorts封面_1080x1920.jpg；記得連結到〈Still On〉完整版（「相關影片」選它）。" },
             { id: "song2-d2", title: "11/23（一）21:00 發 IG 歌詞互動輪播", tag: "IG", detail: "照順序放 01–07 張 PNG，貼上「發布」分頁的定稿文案，記得打開分享到 Threads。發文後 30 分鐘內回前幾則留言。" },
             { id: "song2-d3", title: "11/27（五）看一次數據，記在筆記", tag: "數據", detail: "只看三個數字：YT 平均觀看時長、Short 觀看數、IG 輪播收藏數。和 La La 比較看看。" },
-            { id: "song2-d4", title: "收集「一句話」留言，12/28（一）前挑 3–5 則記進筆記（寫進 Vol.2 的歌詞）", tag: "互動" }
+            { id: "song2-d4", title: "收集「一句話」留言，1/11（一）前挑 3–5 則記進筆記（寫進 Vol.2 的歌詞）", tag: "互動" }
           ]
         }
       ],
@@ -484,45 +484,45 @@ Mellow Meow 第二首歌〈Still On〉
       kind: "playlist",
       title: "下班歌單 Vol.1｜CLOCK OUT GROOVE",
       subtitle: "下班路上，腳步突然變輕了",
-      date: "2026-12-18T21:00:00+08:00",
+      date: "2027-01-08T21:00:00+08:00",
       schedule: [
-        { day: "首播", date: "12/18（五）21:00", items: [ { platform: "YT", what: "歌單長片首播＋DJ 置頂留言", task: "pl1-c1" }, { platform: "IG", what: "Reel #1（順手分享到 Threads）", task: "pl1-c2" } ] },
-        { day: "第 2 支短片", date: "12/21（一）21:00", items: [ { platform: "YT", what: "Short #2", task: "pl1-d1" }, { platform: "IG", what: "Reel #2", task: "pl1-d1" } ] },
-        { day: "第 3 支短片", date: "12/24（四）21:00", items: [ { platform: "YT", what: "Short #3", task: "pl1-d2" }, { platform: "IG", what: "Reel #3", task: "pl1-d2" } ] }
+        { day: "首播", date: "1/8（五）21:00", items: [ { platform: "YT", what: "歌單長片首播＋DJ 置頂留言", task: "pl1-c1" }, { platform: "IG", what: "Reel #1（順手分享到 Threads）", task: "pl1-c2" } ] },
+        { day: "第 2 支短片", date: "1/11（一）21:00", items: [ { platform: "YT", what: "Short #2", task: "pl1-d1" }, { platform: "IG", what: "Reel #2", task: "pl1-d1" } ] },
+        { day: "第 3 支短片", date: "1/14（四）21:00", items: [ { platform: "YT", what: "Short #3", task: "pl1-d2" }, { platform: "IG", what: "Reel #3", task: "pl1-d2" } ] }
       ],
       phases: [
         {
           id: "pl1-B",
           title: "準備",
-          sub: "12/18（五）之前，照順序做",
+          sub: "1/8（五）之前，照順序做",
           tasks: [
-            { id: "pl1-b1", title: "Suno 生成 16 首新歌（每首都有歌詞），加上 Still On、La La 共 18 首", tag: "12/13（日）前・音樂", detail: "每首的 Styles 和歌詞都在「發布」分頁，一首一個區塊，複製貼上即可。用 Custom 模式。先線上試聽，確定再下載 WAV，省下載額度。", steps: ["Suno → Create → Custom", "「發布」分頁每首的區塊：上半段貼到 Styles，下半段貼到 Lyrics", "Exclude Styles 貼共用的那一行", "每首生成 2 個版本挑 1 個，確定 16 首後再下載 WAV", "檔名照順序改成 01_曲名.wav"] },
-            { id: "pl1-b2", title: "歌單主視覺（16:9）：GPT 生成，黑貓在夜晚的街上", tag: "12/13（日）前・視覺", detail: "長片畫面和 YT 縮圖都用這張。GPT Prompt 在「發布」分頁。" },
-            { id: "pl1-b3", title: "把 18 首音檔和主視覺傳給 Claude", tag: "12/14（一）前・交件", detail: "在 Meow and Motion 專案的對話直接傳檔案。" },
-            { id: "pl1-b4", title: "Claude 製作：1 小時歌單影片、縮圖、說明欄（含曲目時間軸）、3 支 Short", tag: "12/16（三）前・Claude", detail: "Claude 會把 18 首接起來（交叉淡入淡出、音量一致），畫面沿用唱片＋黑膠的版型，加上目前播放的曲名。" },
-            { id: "pl1-b5", title: "檢查成品，填上置頂留言裡的「今天的下班小事」", tag: "12/17（四）前・檢查", detail: "置頂留言要放一句你自己當天真實的下班小事，這是頻道的人味來源。" },
-            { id: "pl1-b6", title: "上傳並排定首播 12/18（五）21:00", tag: "12/17（四）晚上・YT", steps: ["YouTube 工作室 → 建立 → 上傳影片", "貼上標題、說明欄（含曲目時間軸）、標籤；上傳縮圖", "變造或合成內容：選「是」", "加入播放清單「Mellow Meow 下班歌單」", "排定時間 → 設為首播 → 12/18（五）21:00"] }
+            { id: "pl1-b1", title: "Suno 生成 16 首新歌（每首都有歌詞），加上 Still On、La La 共 18 首", tag: "1/3（日）前・音樂", detail: "每首的 Styles 和歌詞都在「發布」分頁，一首一個區塊，複製貼上即可。用 Custom 模式。先線上試聽，確定再下載 WAV，省下載額度。", steps: ["Suno → Create → Custom", "「發布」分頁每首的區塊：上半段貼到 Styles，下半段貼到 Lyrics", "Exclude Styles 貼共用的那一行", "每首生成 2 個版本挑 1 個，確定 16 首後再下載 WAV", "檔名照順序改成 01_曲名.wav"] },
+            { id: "pl1-b2", title: "歌單主視覺（16:9）：GPT 生成，黑貓在夜晚的街上", tag: "1/3（日）前・視覺", detail: "長片畫面和 YT 縮圖都用這張。GPT Prompt 在「發布」分頁。" },
+            { id: "pl1-b3", title: "把 18 首音檔和主視覺傳給 Claude", tag: "1/4（一）前・交件", detail: "在 Meow and Motion 專案的對話直接傳檔案。" },
+            { id: "pl1-b4", title: "Claude 製作：1 小時歌單影片、縮圖、說明欄（含曲目時間軸）、3 支 Short", tag: "1/6（三）前・Claude", detail: "Claude 會把 18 首接起來（交叉淡入淡出、音量一致），畫面沿用唱片＋黑膠的版型，加上目前播放的曲名。" },
+            { id: "pl1-b5", title: "檢查成品，填上置頂留言裡的「今天的下班小事」", tag: "1/7（四）前・檢查", detail: "置頂留言要放一句你自己當天真實的下班小事，這是頻道的人味來源。" },
+            { id: "pl1-b6", title: "上傳並排定首播 1/8（五）21:00", tag: "1/7（四）晚上・YT", steps: ["YouTube 工作室 → 建立 → 上傳影片", "貼上標題、說明欄（含曲目時間軸）、標籤；上傳縮圖", "變造或合成內容：選「是」", "加入播放清單「Mellow Meow 下班歌單」", "排定時間 → 設為首播 → 1/8（五）21:00"] }
           ]
         },
         {
           id: "pl1-C",
           title: "首播當天",
-          sub: "12/18（五）晚上",
+          sub: "1/8（五）晚上",
           tasks: [
-            { id: "pl1-c1", title: "12/18（五）21:00 首播開始後，發 DJ 置頂留言", tag: "YT" },
-            { id: "pl1-c2", title: "12/18（五）21:00 IG 發 Reel #1（打開分享到 Threads）", tag: "IG" },
+            { id: "pl1-c1", title: "1/8（五）21:00 首播開始後，發 DJ 置頂留言", tag: "YT" },
+            { id: "pl1-c2", title: "1/8（五）21:00 IG 發 Reel #1（打開分享到 Threads）", tag: "IG" },
             { id: "pl1-c3", title: "設為頻道的精選影片和預告片", tag: "YT", detail: "長片比單曲更適合當首頁門面。" }
           ]
         },
         {
           id: "pl1-D",
           title: "首播後",
-          sub: "12/19（六）起",
+          sub: "1/9（六）起",
           tasks: [
-            { id: "pl1-d0", title: "12/19（六）IG 限時動態發投票：「下班後你是哪一種？」", tag: "IG 限動", detail: "A 一到家就癱在沙發／B 還在回訊息。附上歌單連結貼紙。" },
-            { id: "pl1-d1", title: "12/21（一）21:00 發 Short #2＋Reel #2（同一支）", tag: "YT・IG" },
-            { id: "pl1-d2", title: "12/24（四）21:00 發 Short #3＋Reel #3（同一支）", tag: "YT・IG" },
-            { id: "pl1-d3", title: "12/25（五）看一次數據，記在筆記", tag: "數據", detail: "只看三個數字：歌單平均觀看時長、Shorts 觀看數、新增訂閱。和 La La、Still On 比較。" }
+            { id: "pl1-d0", title: "1/9（六）IG 限時動態發投票：「下班後你是哪一種？」", tag: "IG 限動", detail: "A 一到家就癱在沙發／B 還在回訊息。附上歌單連結貼紙。" },
+            { id: "pl1-d1", title: "1/11（一）21:00 發 Short #2＋Reel #2（同一支）", tag: "YT・IG" },
+            { id: "pl1-d2", title: "1/14（四）21:00 發 Short #3＋Reel #3（同一支）", tag: "YT・IG" },
+            { id: "pl1-d3", title: "1/15（五）看一次數據，記在筆記", tag: "數據", detail: "只看三個數字：歌單平均觀看時長、Shorts 觀看數、新增訂閱。和 La La、Still On 比較。" }
           ]
         }
       ],
@@ -1494,9 +1494,9 @@ Copyright Notice
         {
           label: "Short／Reel 字卡（3 支，每支 15 秒）",
           platform: "共用",
-          text: `#1（12/18）打卡的那一秒 → BGM 自動切換成這首 🎧
-#2（12/21）已讀不回，是我下班後最後的尊嚴 → 那就讓歌先回你
-#3（12/24）平安夜也是週四晚上 → 離週末只剩一個睡眠的距離 ✨
+          text: `#1（1/8）打卡的那一秒 → BGM 自動切換成這首 🎧
+#2（1/11）已讀不回，是我下班後最後的尊嚴 → 那就讓歌先回你
+#3（1/14）週四晚上了 → 離週末只剩一個睡眠的距離 ✨
 
 每支結尾：完整 1 小時歌單在主頁 ↑
 Short 標題格式：字卡那句＋ #下班音樂 #citypop #mellowmeow`
@@ -1507,8 +1507,8 @@ Short 標題格式：字卡那句＋ #下班音樂 #citypop #mellowmeow`
       id: "pl2",
       kind: "playlist",
       title: "下班歌單 Vol.2（情境待定）",
-      subtitle: "1/1 是元旦，改到收假後的第一個週五；情境可以用「收假後的第一週」",
-      date: "2027-01-08T21:00:00+08:00"
+      subtitle: "Vol.1 延到 1/8，Vol.2 跟著改到 1/22（五）；情境待定",
+      date: "2027-01-22T21:00:00+08:00"
     }
   ],
 

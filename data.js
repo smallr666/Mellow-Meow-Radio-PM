@@ -5,8 +5,8 @@
    （對應方式是每個項目的 id，請不要隨意更改 id）。
    ========================================================= */
 window.MM_DATA = {
-  version: "2026.12.12-1",
-  updated: "2026-12-12",
+  version: "2026.12.13-1",
+  updated: "2026-12-13",
 
   rules: [
     "11/25 起轉型：主力格式改成每隔週五 21:00 一集「下班歌單」（約 1 小時），單曲收進歌單裡，不再單獨發歌詞影片。",
@@ -72,7 +72,7 @@ window.MM_DATA = {
       title: "轉型成「下班歌單」",
       sub: "11/30（一）前，大約 20 分鐘",
       tasks: [
-        { id: "p1", title: "確認 Suno 方案的下載額度（Pro 每月 20 首、Premier 60 首）", tag: "11/27（五）前・Suno", detail: "一集歌單約 18 首，Pro 方案一個月的額度幾乎用完。建議這個月升級 Premier，或先在 Suno 線上試聽挑好，只下載確定要用的。" },
+        { id: "p1", title: "Suno 已升級 Pro（年繳），帳號頁顯示每月 20 次下載", tag: "12/13 完成・Suno", detail: "Vol.1 只要下載 16 首新歌的 WAV，額度夠用。先在線上試聽挑好，只下載確定要用的。", done: true },
         { id: "p2", title: "在 YT 建立公開播放清單「Mellow Meow 下班歌單」", tag: "YT", detail: "之後每集歌單、La La、Still On 都加進去，讓觀眾一次播完。" },
         { id: "p3", title: "YT 頻道說明加一句「每隔週五 21:00，一小時下班歌單」", tag: "YT", detail: "到「品牌」分頁可以複製新版頻道說明。" }
       ]
@@ -496,12 +496,13 @@ Mellow Meow 第二首歌〈Still On〉
           title: "準備",
           sub: "1/8（五）之前，照順序做",
           tasks: [
-            { id: "pl1-b1", title: "Suno 生成 16 首新歌（每首都有歌詞），加上 Still On、La La 共 18 首", tag: "1/3（日）前・音樂", detail: "每首的 Styles 和歌詞都在「發布」分頁，一首一個區塊，複製貼上即可。用 Custom 模式。先線上試聽，確定再下載 WAV，省下載額度。", steps: ["Suno → Create → Custom", "「發布」分頁每首的區塊：上半段貼到 Styles，下半段貼到 Lyrics", "Exclude Styles 貼共用的那一行", "每首生成 2 個版本挑 1 個，確定 16 首後再下載 WAV", "檔名照順序改成 01_曲名.wav"] },
-            { id: "pl1-b2", title: "歌單主視覺（16:9）：GPT 生成，黑貓在夜晚的街上", tag: "1/3（日）前・視覺", detail: "長片畫面和 YT 縮圖都用這張。GPT Prompt 在「發布」分頁。" },
-            { id: "pl1-b3", title: "把 18 首音檔和主視覺傳給 Claude", tag: "1/4（一）前・交件", detail: "在 Meow and Motion 專案的對話直接傳檔案。" },
-            { id: "pl1-b4", title: "Claude 製作：1 小時歌單影片、縮圖、說明欄（含曲目時間軸）、3 支 Short", tag: "1/6（三）前・Claude", detail: "Claude 會把 18 首接起來（交叉淡入淡出、音量一致），畫面沿用唱片＋黑膠的版型，加上目前播放的曲名。" },
+            { id: "pl1-b1", title: "Suno 生成 16 首新歌（每首都有歌詞），已挑好版本放進工作區「Mellow Meow VOL.1」", tag: "12/13 完成・音樂", detail: "Suno Pro v6，每首生成 2 個版本挑 1 個。16 首定案版都在工作區「Mellow Meow VOL.1」，沒選的版本留在預設工作區沒刪。加上 Still On、La La 共 18 首。", done: true },
+            { id: "pl1-b1w", title: "從「Mellow Meow VOL.1」下載 16 首 WAV，檔名照順序改成 01_曲名.wav", tag: "1/4（一）前・音樂", detail: "Pro 每月 20 次下載，16 首夠用。Still On、La La 用原本的音檔。", steps: ["Suno → 工作區「Mellow Meow VOL.1」", "每首 ⋯ → Download → WAV", "檔名照曲序改成 01_曲名.wav（跳過 04、18，那兩首是 Still On、La La）"] },
+            { id: "pl1-b2", title: "歌單主視覺（16:9）和 YT 縮圖定稿（你自己做的）", tag: "12/13 完成・視覺", detail: "主視覺和縮圖都是 3840×2160，另有縮圖上傳用的 1920×1080 版（約 0.8MB，YT 上限 2MB）。檔案在 Claude Duet 個人創作頻道的 mellowmeow/vol1-keyvisual/final。", done: true },
+            { id: "pl1-b3", title: "把 18 首音檔傳給 Claude（主視覺已經有了）", tag: "1/4（一）前・交件", detail: "在 Claude Duet 個人創作頻道直接傳檔案。主視覺和縮圖已經在 Claude 那邊。" },
+            { id: "pl1-b4", title: "Claude 製作：1 小時歌單影片、說明欄（含曲目時間軸）、3 支 Short", tag: "1/6（三）前・Claude", detail: "縮圖你已經做好了。Claude 會把 18 首接起來（交叉淡入淡出、音量一致）。畫面照你 12/13 定的方向：開場動畫參考你給的影片約 1:45 那段，接著主視覺循環，先給你看預覽。" },
             { id: "pl1-b5", title: "檢查成品，填上置頂留言裡的「今天的下班小事」", tag: "1/7（四）前・檢查", detail: "置頂留言要放一句你自己當天真實的下班小事，這是頻道的人味來源。" },
-            { id: "pl1-b6", title: "上傳並排定首播 1/8（五）21:00", tag: "1/7（四）晚上・YT", steps: ["YouTube 工作室 → 建立 → 上傳影片", "貼上標題、說明欄（含曲目時間軸）、標籤；上傳縮圖", "變造或合成內容：選「是」", "加入播放清單「Mellow Meow 下班歌單」", "排定時間 → 設為首播 → 1/8（五）21:00"] }
+            { id: "pl1-b6", title: "上傳並排定首播 1/8（五）21:00", tag: "1/7（四）晚上・YT", steps: ["YouTube 工作室 → 建立 → 上傳影片", "貼上標題、說明欄（含曲目時間軸）、標籤；上傳縮圖（用 Vol1_YT縮圖_定稿_上傳用_1920x1080.jpg）", "變造或合成內容：選「是」", "加入播放清單「Mellow Meow 下班歌單」", "排定時間 → 設為首播 → 1/8（五）21:00"] }
           ]
         },
         {

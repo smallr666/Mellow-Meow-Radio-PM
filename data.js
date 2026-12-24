@@ -5,8 +5,8 @@
    （對應方式是每個項目的 id，請不要隨意更改 id）。
    ========================================================= */
 window.MM_DATA = {
-  version: "2026.12.16-1",
-  updated: "2026-12-16",
+  version: "2026.12.24-1",
+  updated: "2026-12-24",
 
   rules: [
     "11/25 起轉型：主力格式改成每隔週五 21:00 一集「下班歌單」（約 1 小時），單曲收進歌單裡，不再單獨發歌詞影片。",
@@ -306,7 +306,7 @@ Mellow Meow 第一首歌〈La La〉
         },
         {
           id: "d4",
-          title: "收集「一句話」留言，1/11（一）前挑 3–5 則記進筆記（寫進 Vol.2 的歌詞）",
+          title: "收集「一句話」留言，Vol.1 首播後的週一前挑 3–5 則記進筆記（寫進 Vol.2 的歌詞）",
           tag: "互動",
           detail: "〈Still On〉的歌詞已經定了，所以 La La 和 Still On 的留言一起留給第 3 首。YT 留言和 IG 留言都看。挑的時候留下帳號名稱，下一首歌的說明欄要標註「歌詞靈感來自 @某某」。這是讓觀眾願意再留言的關鍵。"
         }
@@ -358,7 +358,7 @@ Mellow Meow 第一首歌〈La La〉
             { id: "song2-d1", title: "11/23（一）21:00 發 YT Short", tag: "YT", detail: "用 Still_On_Short.mp4，封面用 Still_On_YT-Shorts封面_1080x1920.jpg；記得連結到〈Still On〉完整版（「相關影片」選它）。" },
             { id: "song2-d2", title: "11/23（一）21:00 發 IG 歌詞互動輪播", tag: "IG", detail: "照順序放 01–07 張 PNG，貼上「發布」分頁的定稿文案，記得打開分享到 Threads。發文後 30 分鐘內回前幾則留言。" },
             { id: "song2-d3", title: "11/27（五）看一次數據，記在筆記", tag: "數據", detail: "只看三個數字：YT 平均觀看時長、Short 觀看數、IG 輪播收藏數。和 La La 比較看看。" },
-            { id: "song2-d4", title: "收集「一句話」留言，1/11（一）前挑 3–5 則記進筆記（寫進 Vol.2 的歌詞）", tag: "互動" }
+            { id: "song2-d4", title: "收集「一句話」留言，Vol.1 首播後的週一前挑 3–5 則記進筆記（寫進 Vol.2 的歌詞）", tag: "互動" }
           ]
         }
       ],
@@ -482,49 +482,70 @@ Mellow Meow 第二首歌〈Still On〉
     {
       id: "pl1",
       kind: "playlist",
-      title: "下班歌單 Vol.1｜CLOCK OUT GROOVE",
-      subtitle: "下班路上，腳步突然變輕了",
+      title: "下班歌單 Vol.1｜CLOCK OUT GROOVE（重做中，首播日待定）",
+      subtitle: "12/18 決定整支重做：新角色、新歌聲、新片頭。首播日等你選：1/8 預告＋1/22 完整版／完整版 1/15／1/8 預告＋1/29 完整版",
       date: "2027-01-08T21:00:00+08:00",
       schedule: [
-        { day: "首播", date: "1/8（五）21:00", items: [ { platform: "YT", what: "歌單長片首播＋DJ 置頂留言", task: "pl1-c1" }, { platform: "IG", what: "Reel #1（順手分享到 Threads）", task: "pl1-c2" } ] },
-        { day: "第 2 支短片", date: "1/11（一）21:00", items: [ { platform: "YT", what: "Short #2", task: "pl1-d1" }, { platform: "IG", what: "Reel #2", task: "pl1-d1" } ] },
-        { day: "第 3 支短片", date: "1/14（四）21:00", items: [ { platform: "YT", what: "Short #3", task: "pl1-d2" }, { platform: "IG", what: "Reel #3", task: "pl1-d2" } ] }
+        { day: "首播或預告（待定）", date: "暫定 1/8（五）21:00，等你選首播方案", items: [ { platform: "YT", what: "歌單長片首播或預告＋DJ 置頂留言", task: "pl1-c1" }, { platform: "IG", what: "Reel #1（順手分享到 Threads）", task: "pl1-c2" } ] },
+        { day: "第 2 支短片", date: "首播後的週一 21:00（日期待定）", items: [ { platform: "YT", what: "Short #2", task: "pl1-d1" }, { platform: "IG", what: "Reel #2", task: "pl1-d1" } ] },
+        { day: "第 3 支短片", date: "首播後的週四 21:00（日期待定）", items: [ { platform: "YT", what: "Short #3", task: "pl1-d2" }, { platform: "IG", what: "Reel #3", task: "pl1-d2" } ] }
       ],
       phases: [
         {
+          id: "pl1-R",
+          title: "Vol.1 重做",
+          sub: "12/18 起，新角色、新歌聲、新片頭",
+          tasks: [
+            { id: "pl1-r1", title: "新角色定稿：姐系女主角、A 套（上班）和 B 套（下班）兩套服裝、配件", tag: "12/21 完成・角色", detail: "配件定稿：音符＋高音譜號不對稱耳環、M 字髮夾、素面耳機、新月銀貓包包吊飾。黑貓角色這支先跳過，之後再設計（非擬人、不走可愛風）。", done: true },
+            { id: "pl1-r2", title: "角色 LoRA v2 訓練完成，正式出圖工作流 MM_FINAL_v2", tag: "12/23 完成・角色", detail: "38 張訓練圖，選用 step1500，左右特徵不再畫反。遠景自動修臉（FaceDetailer）也接好了。側面請讓臉朝畫面左。", done: true },
+            { id: "pl1-r3", title: "舊版 18 首音量正規化到 -14 LUFS", tag: "12/18 完成・音樂", detail: "因為歌曲要用新主唱重做，這批已經用不到；新歌定案後要再做一次（見下方 WAV 項目）。", done: true },
+            { id: "pl1-r4", title: "Suno 用新主唱 Voice「Mellow Meow 主唱」重做 18 首", tag: "進行中・7/18 首定案", detail: "已定案並放進 Suno 播放清單 Vol.1：Clock Out、Elevator Down、Green Light、Still On（新主唱版，旋律和 11/20 單曲不同）、Convenience Glow、Read Later、Neon Steps（慵懶版）。Bus No.21 等你挑 A/B。前 7 首約 21 分鐘，整張目標 55–60 分鐘。進度表在 Meow and Motion 專案的 vol1-remake-tracker.md。" },
+            { id: "pl1-r5", title: "場景庫 19 張＋12 個地點的場景設定集", tag: "12/24 完成・場景", detail: "場景圖都畫清楚，近景中景剪接時再虛化。設定集在 ComfyUI output 的 MM_scene。", done: true },
+            { id: "pl1-r6", title: "片頭新分鏡 24 鏡（紅月結尾）和 24 鏡關鍵格", tag: "12/24 完成・分鏡", detail: "鏡片變門、紅燈變月亮等轉場；#22–#24 改成黃燈閃三下、紅燈、紅月。關鍵格 31 張在 MM_keyframe。12/24 依你的意見重畫了 #4、#8、#9、#10、#22 五鏡。", done: true },
+            { id: "pl1-r7", title: "確認片頭動態的新做法和 5 個新分鏡", tag: "等你回覆・片頭", detail: "看 MM_motion_compare.mp4（左舊右新：每秒 24 張、完整步數、首尾格鎖臉）和 MM_reboard_5shots.jpg。確認後從 #1–#8 開始跑正式版，每鏡約 20–30 分鐘，適合晚上跑。" },
+            { id: "pl1-r8", title: "把新版 Clock Out 音檔給 Claude，24 鏡照新節拍重排", tag: "片頭", detail: "新版 Clock Out 約 3:18，分鏡秒數還是照舊版排的。新歌音檔你會陸續放在雲端硬碟 Vol.1 的 NEW 資料夾。" },
+            { id: "pl1-r9", title: "片頭 24 鏡正式版（本機 Wan 2.2，720p）", tag: "片頭" },
+            { id: "pl1-r10", title: "主視覺和結尾用新角色重畫（B 套、紅月），加標題字，做 YT 縮圖", tag: "視覺" },
+            { id: "pl1-r11", title: "主視覺循環動畫", tag: "視覺" },
+            { id: "pl1-r12", title: "新歌 WAV 下載到雲端硬碟 Vol.1 的 NEW 資料夾，再做 -14 LUFS", tag: "音樂", detail: "下載前先看 Suno 帳號頁還剩幾次 WAV 下載（12/13 的記錄是每月 20 次，當時用了 16 次）。" },
+            { id: "pl1-r13", title: "選首播方案：1/8 預告＋1/22 完整版、完整版 1/15、1/8 預告＋1/29 完整版", tag: "等你選", detail: "Claude 建議 1/8 先放預告、1/22 出完整版：剩下約 16 個晚上的工作，1/10 交件後還有一週緩衝，Vol.2 改 2/19 避開除夕。選好後這頁的日期會全部更新。" }
+          ]
+        },
+        {
           id: "pl1-B",
           title: "準備",
-          sub: "1/8（五）之前，照順序做",
+          sub: "上傳前，照順序做（日期等首播方案定了再填）",
           tasks: [
-            { id: "pl1-b1", title: "Suno 生成 16 首新歌（每首都有歌詞），已挑好版本放進工作區「Mellow Meow VOL.1」", tag: "12/13 完成・音樂", detail: "Suno Pro v6，每首生成 2 個版本挑 1 個。16 首定案版都在工作區「Mellow Meow VOL.1」，沒選的版本留在預設工作區沒刪。加上 Still On、La La 共 18 首。", done: true },
-            { id: "pl1-b1w", title: "16 首 WAV 已下載到雲端硬碟 Vol.1 資料夾", tag: "12/13 完成・音樂", detail: "Claude 核對過 16 首都在、長度和定案版一樣。檔名是「曲名.wav」，沒有 01_ 編號，不影響製作。Still On、La La 用各自資料夾的原檔。", done: true },
-            { id: "pl1-b2", title: "歌單主視覺（16:9）和 YT 縮圖定稿（你自己做的）", tag: "12/13 完成・視覺", detail: "主視覺和縮圖都是 3840×2160，另有縮圖上傳用的 1920×1080 版（約 0.8MB，YT 上限 2MB）。檔案在 Claude Duet 個人創作頻道的 mellowmeow/vol1-keyvisual/final。", done: true },
-            { id: "pl1-b3", title: "18 首音檔和 18 段開場動畫已交給 Claude", tag: "12/15 完成・交件", detail: "開場動畫在 Google Flow 做好，從雲端硬碟「給Claude」資料夾交件。另外做好了 18 首中英歌詞對照 PDF（Vol1_CLOCK_OUT_GROOVE_中英歌詞.pdf）。", done: true },
-            { id: "pl1-b4", title: "Claude 製作 Vol.1 歌單長片（45:39，1080p）", tag: "12/16 完成・Claude", detail: "片頭 v5（18 段開場動畫跟著 Clock Out 拍點剪，0:57 接進主視覺循環），之後主視覺循環、右上 LOGO、每首換 NOW PLAYING 曲名。上傳檔 Vol1_CLOCK_OUT_GROOVE_1080p.mp4 在你家裡電腦的「下載」資料夾（2.74 GB）。720p 檢查版在個人創作頻道。長度照你 12/14 的決定約 46 分鐘，不重複播放。", done: true },
-            { id: "pl1-b4b", title: "Claude 製作：說明欄（含曲目時間軸）、3 支 Short，順便把文案裡的「1 小時」改成符合 46 分鐘", tag: "1/6（三）前・Claude", detail: "曲目時間軸已經算好（0:00 Clock Out … 43:03 La La）。標題 B、縮圖字、Short 結尾字卡都寫著「1 小時」，要一起改。" },
-            { id: "pl1-b5", title: "檢查成品，填上置頂留言裡的「今天的下班小事」", tag: "1/7（四）前・檢查", detail: "長片先看 720p 檢查版（可抽看 2:08、28:42、43:03 的換曲），說明欄和 Short 做好後一起看。置頂留言要放一句你自己當天真實的下班小事，這是頻道的人味來源。" },
-            { id: "pl1-b6", title: "上傳並排定首播 1/8（五）21:00", tag: "1/7（四）晚上・YT", steps: ["YouTube 工作室 → 建立 → 上傳影片（家裡電腦「下載」資料夾的 Vol1_CLOCK_OUT_GROOVE_1080p.mp4）", "貼上標題、說明欄（含曲目時間軸）、標籤；上傳縮圖（用 Vol1_YT縮圖_定稿_上傳用_1920x1080.jpg）", "變造或合成內容：選「是」", "加入播放清單「Mellow Meow 下班歌單」", "排定時間 → 設為首播 → 1/8（五）21:00"] }
+            { id: "pl1-b1", title: "（舊版，已由重做取代）Suno 生成 16 首新歌（每首都有歌詞），已挑好版本放進工作區「Mellow Meow VOL.1」", tag: "12/13 完成・音樂", detail: "Suno Pro v6，每首生成 2 個版本挑 1 個。16 首定案版都在工作區「Mellow Meow VOL.1」，沒選的版本留在預設工作區沒刪。加上 Still On、La La 共 18 首。", done: true },
+            { id: "pl1-b1w", title: "（舊版，已由重做取代）16 首 WAV 已下載到雲端硬碟 Vol.1 資料夾", tag: "12/13 完成・音樂", detail: "Claude 核對過 16 首都在、長度和定案版一樣。檔名是「曲名.wav」，沒有 01_ 編號，不影響製作。Still On、La La 用各自資料夾的原檔。", done: true },
+            { id: "pl1-b2", title: "（舊版，已由重做取代）歌單主視覺（16:9）和 YT 縮圖定稿", tag: "12/13 完成・視覺", detail: "主視覺和縮圖都是 3840×2160，另有縮圖上傳用的 1920×1080 版（約 0.8MB，YT 上限 2MB）。檔案在 Claude Duet 個人創作頻道的 mellowmeow/vol1-keyvisual/final。", done: true },
+            { id: "pl1-b3", title: "（舊版，已由重做取代）18 首音檔和 18 段開場動畫已交給 Claude", tag: "12/15 完成・交件", detail: "開場動畫在 Google Flow 做好，從雲端硬碟「給Claude」資料夾交件。另外做好了 18 首中英歌詞對照 PDF（Vol1_CLOCK_OUT_GROOVE_中英歌詞.pdf）。", done: true },
+            { id: "pl1-b4", title: "（舊版，已由重做取代）Claude 製作 Vol.1 歌單長片（45:39，1080p）", tag: "12/16 完成・Claude", detail: "片頭 v5（18 段開場動畫跟著 Clock Out 拍點剪，0:57 接進主視覺循環），之後主視覺循環、右上 LOGO、每首換 NOW PLAYING 曲名。上傳檔 Vol1_CLOCK_OUT_GROOVE_1080p.mp4 在你家裡電腦的「下載」資料夾（2.74 GB）。720p 檢查版在個人創作頻道。長度照你 12/14 的決定約 46 分鐘，不重複播放。", done: true },
+            { id: "pl1-b4n", title: "Claude 用新歌和新片頭重新輸出 Vol.1 長片（約 55–60 分鐘，1080p）", tag: "交件後・Claude", detail: "片頭 24 鏡照 Clock Out 拍點剪，接主視覺循環，每首換 NOW PLAYING 曲名。需要你家裡電腦開著。" },
+            { id: "pl1-b4b", title: "Claude 製作：說明欄（含新曲目時間軸）、3 支 Short", tag: "交件後・Claude", detail: "曲目時間軸要照新歌重算。長度回到約 1 小時的話，文案裡的「1 小時」可以保留。" },
+            { id: "pl1-b5", title: "檢查成品，填上置頂留言裡的「今天的下班小事」", tag: "上傳前・檢查", detail: "置頂留言要放一句你自己當天真實的下班小事，這是頻道的人味來源。" },
+            { id: "pl1-b6", title: "上傳並排定首播（日期待定，首播前一天晚上）", tag: "YT", steps: ["YouTube 工作室 → 建立 → 上傳影片", "貼上標題、說明欄（含曲目時間軸）、標籤；上傳新縮圖", "變造或合成內容：選「是」", "加入播放清單「Mellow Meow 下班歌單」", "排定時間 → 設為首播 → 選定的首播日 21:00"] }
           ]
         },
         {
           id: "pl1-C",
           title: "首播當天",
-          sub: "1/8（五）晚上",
+          sub: "首播日晚上（日期待定）",
           tasks: [
-            { id: "pl1-c1", title: "1/8（五）21:00 首播開始後，發 DJ 置頂留言", tag: "YT" },
-            { id: "pl1-c2", title: "1/8（五）21:00 IG 發 Reel #1（打開分享到 Threads）", tag: "IG" },
+            { id: "pl1-c1", title: "首播日 21:00 首播開始後，發 DJ 置頂留言", tag: "YT" },
+            { id: "pl1-c2", title: "首播日 21:00 IG 發 Reel #1（打開分享到 Threads）", tag: "IG" },
             { id: "pl1-c3", title: "設為頻道的精選影片和預告片", tag: "YT", detail: "長片比單曲更適合當首頁門面。" }
           ]
         },
         {
           id: "pl1-D",
           title: "首播後",
-          sub: "1/9（六）起",
+          sub: "首播隔天起（日期待定）",
           tasks: [
-            { id: "pl1-d0", title: "1/9（六）IG 限時動態發投票：「下班後你是哪一種？」", tag: "IG 限動", detail: "A 一到家就癱在沙發／B 還在回訊息。附上歌單連結貼紙。" },
-            { id: "pl1-d1", title: "1/11（一）21:00 發 Short #2＋Reel #2（同一支）", tag: "YT・IG" },
-            { id: "pl1-d2", title: "1/14（四）21:00 發 Short #3＋Reel #3（同一支）", tag: "YT・IG" },
-            { id: "pl1-d3", title: "1/15（五）看一次數據，記在筆記", tag: "數據", detail: "只看三個數字：歌單平均觀看時長、Shorts 觀看數、新增訂閱。和 La La、Still On 比較。" }
+            { id: "pl1-d0", title: "首播隔天 IG 限時動態發投票：「下班後你是哪一種？」", tag: "IG 限動", detail: "A 一到家就癱在沙發／B 還在回訊息。附上歌單連結貼紙。" },
+            { id: "pl1-d1", title: "首播後的週一 21:00 發 Short #2＋Reel #2（同一支）", tag: "YT・IG" },
+            { id: "pl1-d2", title: "首播後的週四 21:00 發 Short #3＋Reel #3（同一支）", tag: "YT・IG" },
+            { id: "pl1-d3", title: "首播一週後看一次數據，記在筆記", tag: "數據", detail: "只看三個數字：歌單平均觀看時長、Shorts 觀看數、新增訂閱。和 La La、Still On 比較。" }
           ]
         }
       ],
@@ -1496,9 +1517,9 @@ Copyright Notice
         {
           label: "Short／Reel 字卡（3 支，每支 15 秒）",
           platform: "共用",
-          text: `#1（1/8）打卡的那一秒 → BGM 自動切換成這首 🎧
-#2（1/11）已讀不回，是我下班後最後的尊嚴 → 那就讓歌先回你
-#3（1/14）週四晚上了 → 離週末只剩一個睡眠的距離 ✨
+          text: `#1（首播日）打卡的那一秒 → BGM 自動切換成這首 🎧
+#2（首播後週一）已讀不回，是我下班後最後的尊嚴 → 那就讓歌先回你
+#3（首播後週四）週四晚上了 → 離週末只剩一個睡眠的距離 ✨
 
 每支結尾：完整 1 小時歌單在主頁 ↑
 Short 標題格式：字卡那句＋ #下班音樂 #citypop #mellowmeow`
@@ -1508,9 +1529,9 @@ Short 標題格式：字卡那句＋ #下班音樂 #citypop #mellowmeow`
     {
       id: "pl2",
       kind: "playlist",
-      title: "下班歌單 Vol.2（情境待定）",
-      subtitle: "Vol.1 延到 1/8，Vol.2 跟著改到 1/22（五）；情境待定",
-      date: "2027-01-22T21:00:00+08:00"
+      title: "下班歌單 Vol.2（暫定，情境待定）",
+      subtitle: "日期跟著 Vol.1 首播方案走：1/22 完整版→Vol.2 2/19；1/15→1/29；1/29→2/26。這裡先暫放 2/19（避開 2/5 除夕）",
+      date: "2027-02-19T21:00:00+08:00"
     }
   ],
 
